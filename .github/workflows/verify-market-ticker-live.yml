@@ -1,0 +1,83 @@
+name: Verify published market ticker focus order
+on:
+  push:
+    branches: [ops/verify-market-ticker-a11y-20261130]
+    paths: [.github/workflows/verify-market-ticker-live.yml]
+permissions: {}
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Confirm the public site serves the accessibility fix
+        run: |
+          python3 - <<'PY'
+          from urllib.request import Request, urlopen
+          from time import sleep
+          def get(path):
+              with urlopen(Request('https://standalonenews.com'+path,headers={'User-Agent':'Mozilla/5.0','Cache-Control':'no-cache'}),timeout=15) as response:
+                  return response.read().decode(errors='replace')
+          for attempt in range(28):
+              try:
+                  home=get('/')
+                  script=get('/terminal-panels.js?v=9')
+                  if ('terminal-panels.js?v=9' in home
+                    and 'id="market-previous"' in home
+                    and 'id="market-next"' in home
+                    and 'topScroll.scrollBy' in script
+                    and 'topScroll.tabIndex = 0' not in script):
+                      print('Public homepage and terminal script are running corrected version',flush=True)
+                      break
+              except Exception as e: print('Deployment check:',repr(e),flush=True)
+              sleep(10)
+          else: raise SystemExit('Public site has not deployed the market-ticker accessibility fix')
+          PY
+      - name: Check accessible controls in a live browser
+        run: |
+          npm install --prefix "$RUNNER_TEMP/ticker-live" --no-audit --no-fund playwright-core@1.55.0 axe-core@4.10.3
+          export NODE_PATH="$RUNNER_TEMP/ticker-live/node_modules"
+          export CHROME_BIN="$(command -v google-chrome || command -v chromium)"
+          node --input-type=commonjs - <<'JS'
+          const {chromium}=require('playwright-core');
+          const assert=require('node:assert/strict');
+          const axe=require('axe-core');
+          (async()=>{
+            const browser=await chromium.launch({executablePath:process.env.CHROME_BIN,args:['--no-sandbox']});
+            try{
+              for(const width of [390,1440]){
+                const p=await browser.newPage({viewport:{width,height:900},reducedMotion:'reduce'});
+                await p.addInitScript(()=>{
+                  if(!customElements.get('tv-ticker-tape')){
+                    customElements.define('tv-ticker-tape',class extends HTMLElement{});
+                  }
+                });
+                await p.route('https://widgets.tradingview-widget.com/**',route=>route.abort());
+                await p.goto('https://standalonenews.com/',{waitUntil:'domcontentloaded'});
+                await p.locator('#market-motion').waitFor({state:'visible',timeout:20000});
+                const group=p.locator('#market-top-scroll');
+                assert.equal(await group.getAttribute('tabindex'),null);
+                assert.equal(await group.evaluate(el=>el.tabIndex),-1);
+                const left=p.getByRole('button',{name:'Scroll market quotes left'});
+                const right=p.getByRole('button',{name:'Scroll market quotes right'});
+                for(const button of [left,right]){
+                  assert.equal(await button.getAttribute('aria-controls'),'market-top-scroll');
+                  const b=await button.boundingBox();
+                  assert.ok(b.width>=44&&b.height>=44);
+                }
+                await p.locator('.market-top-track').evaluate(e=>e.style.minWidth='3000px');
+                await right.click();
+                await p.waitForFunction(()=>document.getElementById('market-top-scroll').scrollLeft>0);
+                await left.click();
+                await p.waitForFunction(()=>document.getElementById('market-top-scroll').scrollLeft===0);
+                await p.addScriptTag({content:axe.source});
+                const results=await p.evaluate(async()=> {
+                  const result=await axe.run(document.querySelector('.market-top'),{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}});
+                  return result.violations.map(v=>v.id);
+                });
+                assert.deepEqual(results,[]);
+                console.log('LIVE TICKER',width,'FOCUS AND KEYBOARD NAVIGATION PASS');
+                await p.close();
+              }
+            }finally{await browser.close();}
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
