@@ -273,3 +273,25 @@ body>main.shell .layout{grid-template-columns:minmax(0,1fr) clamp(285px,25%,395p
   .signature-art { right:-3.3rem; bottom:-5.8rem; }
 }
 @media(max-width:370px) { .signature-hero { min-height:0; } .signature-hero h1 { font-size:clamp(1.87rem,7.5vw,2.15rem); } }
+
+/* Explicit, keyboard-operable ticker navigation (fix focusable noninteractive group). */
+.market-top-heading{gap:.2rem;align-items:center}
+.market-top-heading .market-nav-button{
+  min-width:44px;min-height:44px;width:44px;height:44px;
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:0;border:1px solid transparent;border-radius:999px;
+  color:#dfe4eb;background:transparent;font-size:1.8rem;line-height:1;
+}
+.market-top-heading .market-nav-button:is(:hover,:focus-visible){
+  color:#ffc500;background:#2b3037;border-color:#69717d;
+}
+.market-top-heading .market-nav-button:focus-visible{
+  outline:3px solid #ffc500;outline-offset:2px;
+}
+#market-motion{min-height:44px;padding:.45rem .65rem;border-radius:999px}
+@media(max-width:760px){
+  .market-top{grid-template-columns:minmax(0,1fr)}
+  .market-top-heading{padding:.1rem .65rem}
+  .market-top-heading h2{margin-right:auto}
+  .market-top-scroll{width:100%}
+}

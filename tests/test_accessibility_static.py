@@ -76,6 +76,16 @@ class StaticAccessibilityRegressionTests(unittest.TestCase):
             self.assertIn(f'for="{field}"', html)
         self.assertIn('href="./edition.html#brief"', html)
 
+    def test_market_ticker_has_real_keyboard_controls_not_focusable_group(self):
+        page = read("index.html")
+        scripts = read("terminal-panels.js")
+        self.assertIn('id="market-previous" aria-label="Scroll market quotes left"', page)
+        self.assertIn('id="market-next" aria-label="Scroll market quotes right"', page)
+        self.assertIn("topScroll.scrollBy", scripts)
+        self.assertNotRegex(scripts, r"topScroll\\.tabIndex\\s*=\\s*0")
+        self.assertRegex(page, r'<div class="market-top-scroll"[^>]+role="group"[^>]*>')
+        self.assertNotRegex(page, r'<div class="market-top-scroll"[^>]+tabindex=')
+
     def test_focus_and_reduced_motion_remain_supported(self):
         css = read("broadsheet.css")
         self.assertIn(":focus-visible", css)

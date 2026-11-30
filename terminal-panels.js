@@ -245,8 +245,21 @@ function pauseTicker() {
   updateTickerMotion();
 }
 
+/* The scrolling group itself is not an interactive control and must not sit
+   in the tab sequence. Give keyboard and switch users real, labelled buttons
+   for the same motion available by touch or mouse. */
+function moveTicker(direction) {
+  pauseTicker();
+  const distance = Math.max(220, Math.round(topScroll.clientWidth * .7));
+  topScroll.scrollBy({
+    left: direction * distance,
+    behavior: reducedMotion.matches ? 'auto' : 'smooth',
+  });
+}
+element('market-previous').addEventListener('click', () => moveTicker(-1));
+element('market-next').addEventListener('click', () => moveTicker(1));
+
 customElements.whenDefined('tv-ticker-tape').then(() => {
-  topScroll.tabIndex = 0;
   updateTickerMotion();
   marketMotion.hidden = false;
   marketMotion.addEventListener('click', () => {
