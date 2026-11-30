@@ -24,6 +24,30 @@ async function main(){
   await page.route('**/data/news.json',r=>r.fulfill({json:{updated_at:new Date().toISOString(),items:[]}}));
   await page.goto(base,{waitUntil:'domcontentloaded'});
   await page.locator('#headlines button.row-title').first().waitFor();
+  // A group must not become an extra keyboard stop when the ticker widget loads.
+  const tape=page.locator('#market-top-scroll');
+  await page.evaluate(() => {
+    if (!customElements.get('tv-ticker-tape')) {
+      customElements.define('tv-ticker-tape', class extends HTMLElement {});
+    }
+  });
+  await page.waitForFunction(() => document.querySelector('#market-motion').hidden === false);
+  assert.equal(await tape.getAttribute('tabindex'),null,'ticker group should not be keyboard-focusable');
+  assert.equal(await tape.evaluate(el=>el.tabIndex),-1,'no extra tab stop in focus order');
+  const tickerLeft=page.getByRole('button',{name:'Scroll market quotes left'});
+  const tickerRight=page.getByRole('button',{name:'Scroll market quotes right'});
+  assert.ok(await tickerLeft.isVisible() && await tickerRight.isVisible());
+  for(const button of [tickerLeft,tickerRight]){
+    assert.equal(await button.getAttribute('aria-controls'),'market-top-scroll');
+    const bounds=await button.boundingBox();
+    assert.ok(bounds.width>=44&&bounds.height>=44,'market quote scroll buttons must have 44px targets');
+  }
+  await page.locator('.market-top-track').evaluate(el=>el.style.minWidth='3000px');
+  await tickerRight.click();
+  await page.waitForFunction(()=>document.getElementById('market-top-scroll').scrollLeft>0);
+  await tickerLeft.click();
+  await page.waitForFunction(()=>document.getElementById('market-top-scroll').scrollLeft===0);
+
   const hero=page.locator('.signature-hero');
   assert.equal(await hero.count(),1,'branded hero present');
   assert.equal(await hero.evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(255, 197, 0)','signature yellow');

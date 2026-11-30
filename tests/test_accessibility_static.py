@@ -82,7 +82,7 @@ class StaticAccessibilityRegressionTests(unittest.TestCase):
         self.assertIn('id="market-previous" aria-label="Scroll market quotes left"', page)
         self.assertIn('id="market-next" aria-label="Scroll market quotes right"', page)
         self.assertIn("topScroll.scrollBy", scripts)
-        self.assertNotRegex(scripts, r"topScroll\\.tabIndex\\s*=\\s*0")
+        self.assertNotRegex(scripts, r"topScroll\.tabIndex\s*=\s*0")
         self.assertRegex(page, r'<div class="market-top-scroll"[^>]+role="group"[^>]*>')
         self.assertNotRegex(page, r'<div class="market-top-scroll"[^>]+tabindex=')
 

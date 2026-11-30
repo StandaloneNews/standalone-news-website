@@ -1,10 +1,12 @@
 name: Terminal redesign accessibility and interaction tests
 on:
   push:
-    branches: [main, feature/free-news-terminal-redesign, feature/rounded-terminal-split-trackers, fix/full-width-terminal-dark-calendar]
+    branches: [main, feature/free-news-terminal-redesign, feature/rounded-terminal-split-trackers, fix/full-width-terminal-dark-calendar, fix/market-ticker-focus-order-20261130]
     paths:
       - "index.html"
       - "terminal.js"
+      - "terminal-panels.js"
+      - "tests/test_accessibility_static.py"
       - "terminal-redesign.css"
       - "terminal-story.js"
       - "wire-feed.js"
@@ -42,6 +44,7 @@ jobs:
           node --check terminal-story.js
           node --check trackers.js
           node --check terminal.js
+          node --check terminal-panels.js
           python3 -m unittest discover -s tests -p 'test_*.py'
       - name: Run browser interaction and WCAG smoke tests
         run: |
