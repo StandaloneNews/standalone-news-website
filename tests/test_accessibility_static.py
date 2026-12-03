@@ -76,6 +76,14 @@ class StaticAccessibilityRegressionTests(unittest.TestCase):
             self.assertIn(f'for="{field}"', html)
         self.assertIn('href="./edition.html#brief"', html)
 
+    def test_market_ticker_uses_composited_animation_and_no_frame_scroll_writes(self):
+        scripts = read("terminal-panels.js")
+        self.assertIn("topTrack.animate(", scripts)
+        self.assertIn("IntersectionObserver(", scripts)
+        self.assertIn("visibilitychange", scripts)
+        self.assertNotIn("requestAnimationFrame(advanceTicker)", scripts)
+        self.assertNotIn("topScroll.scrollLeft = tickerPosition", scripts)
+
     def test_market_ticker_has_real_keyboard_controls_not_focusable_group(self):
         page = read("index.html")
         scripts = read("terminal-panels.js")

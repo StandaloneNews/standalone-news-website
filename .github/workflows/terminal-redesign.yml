@@ -30,6 +30,7 @@ on:
       - "trackers.html"
       - "trackers.js"
       - "tests/terminal-redesign.test.cjs"
+      - "tests/market-ticker-performance.test.cjs"
       - ".github/workflows/terminal-redesign.yml"
 permissions:
   contents: read
@@ -53,3 +54,4 @@ jobs:
           export NODE_PATH="$RUNNER_TEMP/terminal-smoke/node_modules"
           export CHROME_BIN="$(command -v google-chrome || command -v chromium)"
           node tests/terminal-redesign.test.cjs
+          node tests/market-ticker-performance.test.cjs
