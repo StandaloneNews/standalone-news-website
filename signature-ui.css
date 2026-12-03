@@ -295,3 +295,10 @@ body>main.shell .layout{grid-template-columns:minmax(0,1fr) clamp(285px,25%,395p
   .market-top-heading h2{margin-right:auto}
   .market-top-scroll{width:100%}
 }
+
+/* Market tape: minimize layout work and stop the composited motion off-screen. */
+.market-top-track{transform:translateZ(0);backface-visibility:hidden}
+.market-top-scroll[data-playing]{overflow-x:hidden;overscroll-behavior-x:contain}
+@media(prefers-reduced-motion:reduce){
+  .market-top-track{scroll-behavior:auto}
+}

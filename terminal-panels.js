@@ -201,42 +201,80 @@ function loadMarkets() {
 
 const topScroll = element('market-top-scroll');
 const topQuotes = element('market-top-quotes');
+const topTrack = topScroll.querySelector('.market-top-track');
 const marketMotion = element('market-motion');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-let tickerPlaying = !reducedMotion.matches;
-let duplicateQuotes;
-let tickerFrame;
-let tickerPosition = 0;
-let tickerTime;
 
-function advanceTicker(time) {
-  if (tickerTime !== undefined) {
-    const elapsed = Math.min(time - tickerTime, 50);
-    tickerPosition = (tickerPosition + elapsed * .04) % Math.max(topQuotes.offsetWidth, 1);
-    topScroll.scrollLeft = tickerPosition;
-  }
-  tickerTime = time;
-  tickerFrame = requestAnimationFrame(advanceTicker);
+// Animate a composited transform instead of writing scrollLeft on every frame.
+// That avoids repeatedly re-painting the TradingView custom element.
+const TICKER_SPEED_PX_PER_SECOND = 30;
+let tickerPlaying = !reducedMotion.matches;
+let tickerReady = false;
+let tickerVisible = true;
+let tickerAnimation = null;
+let tickerDistance = 0;
+let tickerDuration = 0;
+
+function ensureTickerClone() {
+  if (topTrack.children.length > 1) return;
+  const duplicate = topQuotes.cloneNode(false);
+  duplicate.removeAttribute('id');
+  duplicate.setAttribute('aria-hidden', 'true');
+  duplicate.inert = true;
+  topQuotes.after(duplicate);
+}
+
+function startTickerAnimation() {
+  ensureTickerClone();
+  const distance = topQuotes.offsetWidth;
+  if (!distance) return;
+
+  const offset = ((topScroll.scrollLeft % distance) + distance) % distance;
+  const duration = Math.max(18000, distance / TICKER_SPEED_PX_PER_SECOND * 1000);
+  topTrack.style.willChange = 'transform';
+  const animation = topTrack.animate(
+    [{ transform: 'translate3d(0,0,0)' }, { transform: 'translate3d(-' + distance + 'px,0,0)' }],
+    { duration, iterations: Infinity, easing: 'linear' }
+  );
+  animation.pause();
+  animation.currentTime = offset / distance * duration;
+  topScroll.scrollLeft = 0;
+  tickerAnimation = animation;
+  tickerDistance = distance;
+  tickerDuration = duration;
+}
+
+function freezeTickerToScroll() {
+  if (!tickerAnimation) return;
+  const progress = ((Number(tickerAnimation.currentTime) || 0) % tickerDuration) / tickerDuration;
+  const offset = Math.round(progress * tickerDistance);
+  tickerAnimation.cancel();
+  tickerAnimation = null;
+  topTrack.style.willChange = '';
+  // Maintain the currently visible quotes when animation stops.
+  // Unlike the old implementation, this write happens once, not every frame.
+  topScroll.scrollLeft = offset;
 }
 
 function updateTickerMotion() {
-  cancelAnimationFrame(tickerFrame);
-  topScroll.toggleAttribute('data-playing', tickerPlaying);
   marketMotion.textContent = tickerPlaying ? 'Pause ticker' : 'Play ticker';
-  if (!tickerPlaying) return;
+  if (!tickerReady) return;
 
-  // The inert copy keeps the visible row continuous as the first row wraps.
-  if (!duplicateQuotes) {
-    duplicateQuotes = topQuotes.cloneNode(false);
-    duplicateQuotes.removeAttribute('id');
-    duplicateQuotes.setAttribute('aria-hidden', 'true');
-    duplicateQuotes.inert = true;
-    topQuotes.after(duplicateQuotes);
+  if (!tickerPlaying) {
+    freezeTickerToScroll();
+    topScroll.removeAttribute('data-playing');
+    return;
   }
+  if (!tickerAnimation) startTickerAnimation();
+  if (!tickerAnimation) return;
 
-  tickerPosition = topScroll.scrollLeft;
-  tickerTime = undefined;
-  tickerFrame = requestAnimationFrame(advanceTicker);
+  if (tickerVisible && !document.hidden) {
+    tickerAnimation.play();
+    topScroll.setAttribute('data-playing', '');
+  } else {
+    tickerAnimation.pause();
+    topScroll.removeAttribute('data-playing');
+  }
 }
 
 function pauseTicker() {
@@ -245,9 +283,8 @@ function pauseTicker() {
   updateTickerMotion();
 }
 
-/* The scrolling group itself is not an interactive control and must not sit
-   in the tab sequence. Give keyboard and switch users real, labelled buttons
-   for the same motion available by touch or mouse. */
+/* Keep the previous accessible arrow controls and native manual scrolling.
+   A stationary ticker can still be navigated using mouse, touch or keyboard. */
 function moveTicker(direction) {
   pauseTicker();
   const distance = Math.max(220, Math.round(topScroll.clientWidth * .7));
@@ -260,18 +297,41 @@ element('market-previous').addEventListener('click', () => moveTicker(-1));
 element('market-next').addEventListener('click', () => moveTicker(1));
 
 customElements.whenDefined('tv-ticker-tape').then(() => {
+  tickerReady = true;
   updateTickerMotion();
   marketMotion.hidden = false;
   marketMotion.addEventListener('click', () => {
     tickerPlaying = !tickerPlaying;
     updateTickerMotion();
   });
+
   for (const event of ['focusin', 'pointerdown', 'wheel']) {
     topScroll.addEventListener(event, pauseTicker, { passive: true });
   }
   reducedMotion.addEventListener('change', event => {
     if (event.matches) pauseTicker();
   });
+  document.addEventListener('visibilitychange', updateTickerMotion);
+
+  // The ticker need not consume animation work when scrolled off the page.
+  if ('IntersectionObserver' in window) {
+    const viewportObserver = new IntersectionObserver(entries => {
+      tickerVisible = entries[0].isIntersecting;
+      updateTickerMotion();
+    });
+    viewportObserver.observe(topScroll);
+  }
+
+  // Recalculate only when responsive layout actually changes quote width.
+  if ('ResizeObserver' in window) {
+    const resizeObserver = new ResizeObserver(() => {
+      if (tickerAnimation && Math.abs(topQuotes.offsetWidth - tickerDistance) > 2) {
+        freezeTickerToScroll();
+        updateTickerMotion();
+      }
+    });
+    resizeObserver.observe(topQuotes);
+  }
 });
 
 const marketPanel = element('market-panel');

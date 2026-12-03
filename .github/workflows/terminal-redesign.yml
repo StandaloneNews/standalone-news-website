@@ -1,7 +1,7 @@
 name: Terminal redesign accessibility and interaction tests
 on:
   push:
-    branches: [main, feature/free-news-terminal-redesign, feature/rounded-terminal-split-trackers, fix/full-width-terminal-dark-calendar, fix/market-ticker-focus-order-20261130]
+    branches: [main, feature/free-news-terminal-redesign, feature/rounded-terminal-split-trackers, fix/full-width-terminal-dark-calendar, fix/market-ticker-focus-order-20261130, perf/compositor-market-ticker-20261203]
     paths:
       - "index.html"
       - "terminal.js"
