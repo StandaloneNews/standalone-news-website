@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-05T09:25:36Z",
+  "updated_at": "2026-12-05T18:16:48Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 10,
+  "sources_ok": 12,
   "sources_attempted": 38,
   "leagues": [
     {
       "id": "ufc",
       "name": "UFC",
-      "events": 6
+      "events": 5
     },
     {
       "id": "nfl",
@@ -63,12 +63,12 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 0
+      "events": 1
     },
     {
       "id": "ucl",
       "name": "UEFA Champions League",
-      "events": 0
+      "events": 1
     },
     {
       "id": "brasileirao",
@@ -107,160 +107,6 @@
     }
   ],
   "events": [
-    {
-      "id": "mma-20261205-ufc-saudi-arabia-adesanya-vs-kopylov",
-      "league": "ufc",
-      "name": "UFC Saudi Arabia: Adesanya vs. Kopylov",
-      "date": "2026-12-05T00:00:00Z",
-      "date_only": true,
-      "state": "upcoming",
-      "status": "Event date confirmed · Start time TBD",
-      "participants": [],
-      "fights": [
-        {
-          "fighters": [
-            {
-              "name": "Israel Adesanya",
-              "score": ""
-            },
-            {
-              "name": "Roman Kopylov",
-              "score": ""
-            }
-          ],
-          "state": "upcoming",
-          "detail": "Scheduled"
-        },
-        {
-          "fighters": [
-            {
-              "name": "Ian Machado Garry",
-              "score": ""
-            },
-            {
-              "name": "Yaroslav Amosov",
-              "score": ""
-            }
-          ],
-          "state": "upcoming",
-          "detail": "Scheduled"
-        },
-        {
-          "fighters": [
-            {
-              "name": "Luke Riley",
-              "score": ""
-            },
-            {
-              "name": "Gabriel Santos",
-              "score": ""
-            }
-          ],
-          "state": "upcoming",
-          "detail": "Scheduled"
-        },
-        {
-          "fighters": [
-            {
-              "name": "Levan Chokheli",
-              "score": ""
-            },
-            {
-              "name": "Islam Dulatov",
-              "score": ""
-            }
-          ],
-          "state": "upcoming",
-          "detail": "Scheduled"
-        },
-        {
-          "fighters": [
-            {
-              "name": "Mairon Santos",
-              "score": ""
-            },
-            {
-              "name": "Akbar Abdullaev",
-              "score": ""
-            }
-          ],
-          "state": "upcoming",
-          "detail": "Scheduled"
-        },
-        {
-          "fighters": [
-            {
-              "name": "Magomed Tuchalov",
-              "score": ""
-            },
-            {
-              "name": "Ion Cutelaba",
-              "score": ""
-            }
-          ],
-          "state": "upcoming",
-          "detail": "Scheduled"
-        },
-        {
-          "fighters": [
-            {
-              "name": "Uran Satybaldiev",
-              "score": ""
-            },
-            {
-              "name": "Ivan Gnizditskiy",
-              "score": ""
-            }
-          ],
-          "state": "upcoming",
-          "detail": "Scheduled"
-        },
-        {
-          "fighters": [
-            {
-              "name": "Abdul Hussein",
-              "score": ""
-            },
-            {
-              "name": "Hecher Sosa",
-              "score": ""
-            }
-          ],
-          "state": "upcoming",
-          "detail": "Scheduled"
-        },
-        {
-          "fighters": [
-            {
-              "name": "Mateusz Rebecki",
-              "score": ""
-            },
-            {
-              "name": "Elves Brener",
-              "score": ""
-            }
-          ],
-          "state": "upcoming",
-          "detail": "Scheduled"
-        },
-        {
-          "fighters": [
-            {
-              "name": "Modestino Rodrigues",
-              "score": ""
-            },
-            {
-              "name": "Matthieu Duclos",
-              "score": ""
-            }
-          ],
-          "state": "upcoming",
-          "detail": "Scheduled"
-        }
-      ],
-      "url": "https://www.mmafighting.com/schedule",
-      "source": "MMA Fighting event schedule"
-    },
     {
       "id": "mma-20261212-ufc-335-oliveira-vs-lopes",
       "league": "ufc",
@@ -1014,114 +860,152 @@
       "url": ""
     },
     {
-      "id": "sportsdb-2591948",
+      "id": "sportsdb-2591950",
       "league": "nhl",
-      "name": "Boston Bruins vs Detroit Red Wings",
-      "date": "2026-12-05T18:00:00Z",
+      "name": "Nashville Predators vs Columbus Blue Jackets",
+      "date": "2026-12-05T19:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Boston Bruins",
+          "name": "Nashville Predators",
           "score": ""
         },
         {
-          "name": "Detroit Red Wings",
+          "name": "Columbus Blue Jackets",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2631129",
+      "id": "sportsdb-2631130",
       "league": "ncaaf",
-      "name": "Miami (FL) vs Wake Forest",
-      "date": "2026-12-05T17:00:00Z",
+      "name": "Prairie View A and M vs Alabama A and M",
+      "date": "2026-12-05T19:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Miami (FL)",
+          "name": "Prairie View A and M",
           "score": ""
         },
         {
-          "name": "Wake Forest",
+          "name": "Alabama A and M",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2494135",
+      "id": "sportsdb-2494136",
       "league": "epl",
-      "name": "Chelsea vs Liverpool",
-      "date": "2026-12-05T12:30:00Z",
+      "name": "Brentford vs Manchester City",
+      "date": "2026-12-05T20:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Chelsea",
+          "name": "Brentford",
           "score": ""
         },
         {
-          "name": "Liverpool",
+          "name": "Manchester City",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2506318",
+      "id": "sportsdb-2506309",
       "league": "laliga",
-      "name": "Racing de Santander vs Deportivo de A Coruña",
-      "date": "2026-12-05T13:00:00Z",
+      "name": "Barcelona vs Celta Vigo",
+      "date": "2026-12-05T20:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Racing de Santander",
+          "name": "Barcelona",
           "score": ""
         },
         {
-          "name": "Deportivo de A Coruña",
+          "name": "Celta Vigo",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2508829",
+      "id": "sportsdb-2508834",
       "league": "bundesliga",
-      "name": "Freiburg vs Hoffenheim",
-      "date": "2026-12-05T14:30:00Z",
+      "name": "Schalke 04 vs Borussia Dortmund",
+      "date": "2026-12-06T14:30:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Freiburg",
+          "name": "Schalke 04",
           "score": ""
         },
         {
-          "name": "Hoffenheim",
+          "name": "Borussia Dortmund",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2482277",
+      "id": "sportsdb-2482270",
       "league": "seriea",
-      "name": "Monza vs Como",
-      "date": "2026-12-05T14:00:00Z",
+      "name": "Napoli vs Lecce",
+      "date": "2026-12-05T19:45:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Monza",
+          "name": "Napoli",
           "score": ""
         },
         {
-          "name": "Como",
+          "name": "Lecce",
+          "score": ""
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "sportsdb-2489572",
+      "league": "ligue1",
+      "name": "Monaco vs Angers",
+      "date": "2026-12-05T19:45:00Z",
+      "state": "upcoming",
+      "status": "NS",
+      "participants": [
+        {
+          "name": "Monaco",
+          "score": ""
+        },
+        {
+          "name": "Angers",
+          "score": ""
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "sportsdb-2594626",
+      "league": "ucl",
+      "name": "Villarreal vs Sabah Baku",
+      "date": "2026-12-08T17:45:00Z",
+      "state": "upcoming",
+      "status": "NS",
+      "participants": [
+        {
+          "name": "Villarreal",
+          "score": ""
+        },
+        {
+          "name": "Sabah Baku",
           "score": ""
         }
       ],
@@ -1130,11 +1014,277 @@
   ],
   "stories": [
     {
-      "title": "Pochettino faces ‘must-win’ Manchester United clash: Premier League buildup – matchday live",
+      "title": "Sang strikes twice in Shrewsbury comeback win against Burton",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cm702lpew3dro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T18:10:15Z",
+      "league": "all"
+    },
+    {
+      "title": "England v Ukraine: Women’s World Cup qualifying playoff, second leg – live",
       "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/live/2026/dec/05/pochettino-faces-must-win-manchester-united-clash-premier-league-buildup-matchday-live",
-      "date": "2026-12-05T09:15:40Z",
+      "url": "https://www.theguardian.com/football/live/2026/dec/05/england-v-ukraine-womens-world-cup-qualifying-playoff-second-leg-live",
+      "date": "2026-12-05T18:09:48Z",
       "league": "soccer"
+    },
+    {
+      "title": "Manchester United face Coventry after protest delay; Nottingham Forest v Brighton: football - live",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/live/2026/dec/05/manchester-united-v-coventry-aston-villa-v-crystal-palace-and-more-football-live",
+      "date": "2026-12-05T18:09:15Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T18:09:12Z",
+      "league": "all"
+    },
+    {
+      "title": "Scottish Premiership: Celtic take over at the top after demolition of St Johnstone",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/05/scottish-premiership-celtic-hearts",
+      "date": "2026-12-05T18:04:55Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Xabi Alonso’s Chelsea show true colours at last with Emegha at their beating heart | Jonathan WIlson",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/05/xabi-alonso-chelsea-emmanuel-emegha-liverpool",
+      "date": "2026-12-05T17:59:26Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Trump beats Chang to reach third UK final in a row",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T17:58:03Z",
+      "league": "all"
+    },
+    {
+      "title": "Burrowes scores twice as Wigan beat Barnsley",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq4gnr1dzprno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T17:56:55Z",
+      "league": "all"
+    },
+    {
+      "title": "Leicester edge thriller after Searle and Van der Flier give Harlequins too much to do",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/harlequins-leicester-prem-rugby-union-match-report",
+      "date": "2026-12-05T17:51:14Z",
+      "league": "all"
+    },
+    {
+      "title": "Villa second-half response 'fantastic' - Emery",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq4gnl170gz8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T17:47:46Z",
+      "league": "soccer"
+    },
+    {
+      "title": "McLaughlin winner sends Mansfield past Colchester in FA Cup second round",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwlym13xzx93o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T17:39:01Z",
+      "league": "all"
+    },
+    {
+      "title": "Aston Villa fight back for stunning draw as Crystal Palace blow three-goal lead",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/05/aston-villa-crystal-palace-premier-league-match-report",
+      "date": "2026-12-05T17:38:28Z",
+      "league": "all"
+    },
+    {
+      "title": "Championship roundup: Wolves put four past Southampton to go top; Stoke beat QPR",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/05/championship-roundup-middlesbrough-derby-wolves-southampton-west-brom-stoke",
+      "date": "2026-12-05T17:32:00Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Former Stockport County player Stokes hits double to send Reading through",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T17:30:38Z",
+      "league": "all"
+    },
+    {
+      "title": "Gourna-Douath and Belloumi strike as Hull end Bournemouth’s unbeaten run",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/2026/dec/05/bournemouth-hull-premier-league-match-report",
+      "date": "2026-12-05T17:28:30Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Exeter upset League One Stevenage to reach FA Cup third round",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwdd1g8639n1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T17:21:00Z",
+      "league": "all"
+    },
+    {
+      "title": "Eight-try Gloucester crush lacklustre Newcastle",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmglrg612wzko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T17:11:42Z",
+      "league": "all"
+    },
+    {
+      "title": "Calvert-Lewin grabs late winner to deny Ipswich and boost Leeds’ Euro dream",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/05/leeds-ipswich-premier-league-match-report",
+      "date": "2026-12-05T17:07:53Z",
+      "league": "all"
+    },
+    {
+      "title": "Manchester United’s Premier League match against Coventry delayed by protest",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest",
+      "date": "2026-12-05T17:01:50Z",
+      "league": "all"
+    },
+    {
+      "title": "Bolton beat Blackburn to end winless home run",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.ukundefined/?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T16:41:18Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T16:39:43Z",
+      "league": "all"
+    },
+    {
+      "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T16:38:39Z",
+      "league": "all"
+    },
+    {
+      "title": "Caicedo in midfield, Welbeck up top - Alonso's Chelsea click",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm2mr8v3z47o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T16:36:06Z",
+      "league": "all"
+    },
+    {
+      "title": "Il Etait Temps imperious in Tingle Creek but Cristal D’Estruval suffers fatal injury",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/05/horse-racing-tingle-creek-bumper-sandown-card-live",
+      "date": "2026-12-05T16:27:27Z",
+      "league": "all"
+    },
+    {
+      "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T16:13:09Z",
+      "league": "all"
+    },
+    {
+      "title": "Isack Hadjar dominates to claim maiden F1 pole position at Abu Dhabi GP",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/isack-hadjar-dominates-to-claim-maiden-f1-pole-position-at-abu-dhabi-gp",
+      "date": "2026-12-05T16:03:37Z",
+      "league": "all"
+    },
+    {
+      "title": "Former Swansea boss Sheehan close to Lincoln job",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjmkz9edo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T15:49:22Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Elina Svitolina’s car-crash interview laid bare the strain of playing through war",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/elina-svitolina-gael-monfils-divorce-interview-ukraine-war",
+      "date": "2026-12-05T15:46:03Z",
+      "league": "all"
+    },
+    {
+      "title": "Chelsea's 'most complete' performance of season - Alonso",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T15:12:29Z",
+      "league": "all"
+    },
+    {
+      "title": "First-half display not at expected 'standards' - Iraola",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cvlyj5dp04peo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T15:04:48Z",
+      "league": "all"
+    },
+    {
+      "title": "Chelsea make Liverpool pay after Barcola sees red in dominant victory",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/05/chelsea-liverpool-premier-league-match-report",
+      "date": "2026-12-05T14:39:32Z",
+      "league": "all"
+    },
+    {
+      "title": "Nightmare for Barcola and Caicedo runs show - Chelsea v Liverpool player ratings",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c3pw40qpy217o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T14:34:01Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Glory for Gardner as Sydney Sixers surge to WBBL triumph in dramatic defeat of Perth",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/wbbl-sydney-sixers-perth-scorchers-final-match-report",
+      "date": "2026-12-05T12:33:02Z",
+      "league": "all"
+    },
+    {
+      "title": "Bare-knuckle boxer dies after collapsing during fight",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T12:10:47Z",
+      "league": "all"
+    },
+    {
+      "title": "Burn extends Newcastle deal until summer of 2028",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T11:41:23Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Rees-Zammit adds to Wales' Six Nations injury worry",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw053v7j072zo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T10:27:55Z",
+      "league": "all"
+    },
+    {
+      "title": "O'Neill 'confident' NI will qualify for Euro 2028",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T10:17:27Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Polish bare-knuckle fighter Janusz Magdon dies after bout",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/polish-bare-knuckle-fighter-janusz-magdon-dies-after-bout",
+      "date": "2026-12-05T10:04:53Z",
+      "league": "all"
+    },
+    {
+      "title": "PWHL 2026-27 season preview: new teams, old rivals and Olympic gold medalists",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/05/pwhl-2026-27-season-preview-teams-schedule-how-to-watch",
+      "date": "2026-12-05T10:00:24Z",
+      "league": "all"
     },
     {
       "title": "McIlroy nine shots off lead at Australian Open",
@@ -1148,13 +1298,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T08:29:27Z",
-      "league": "all"
-    },
-    {
-      "title": "Toone's England comeback a show of character",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05T08:00:37Z",
       "league": "all"
     },
     {
@@ -1173,276 +1316,17 @@
     },
     {
       "title": "Who am I? Guess WSL star No 14",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/crpd0g8l5l2xo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T07:31:09Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Man-management is harder without full control of your club - Pulis",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T07:12:34Z",
-      "league": "all"
-    },
-    {
-      "title": "Who am I? Plus today's other quizzes",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr4gnv1ld82no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05T06:53:35Z",
-      "league": "all"
-    },
-    {
-      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05T06:47:58Z",
-      "league": "all"
-    },
-    {
-      "title": "Chapecoense plane crash survivor Alan Ruschel: ‘I need to tell my story’",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/05/chapecoense-plane-crash-survivor-alan-ruschel-interview-brazil",
-      "date": "2026-12-05T06:00:21Z",
-      "league": "all"
-    },
-    {
-      "title": "Cameron Bancroft still in frame for Australia Test return despite friction, McDonald says",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/05/cameron-bancroft-australia-test-cricket-team-friction-mcdonald",
-      "date": "2026-12-05T05:15:06Z",
-      "league": "all"
-    },
-    {
-      "title": "Australian sprint prodigy breaks Raelene Boyle’s 58-year-old U20 200m record at age of 15",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/05/australia-sprint-teenager-charlotte-ehioghae-breaks-national-junior-200m-record",
-      "date": "2026-12-05T03:17:33Z",
-      "league": "all"
-    },
-    {
-      "title": "Murphy calls foul on himself in classy display of sportsmanship",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/snooker/videos/cw33gjemp461o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05T00:51:24Z",
-      "league": "all"
-    },
-    {
-      "title": "Trump edges out O’Sullivan as three Chinese players make UK Championship last four",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/judd-trump-ronnie-osullivan-chang-bingyu-uk-championship-snooker",
-      "date": "2026-12-05T00:46:18Z",
-      "league": "all"
-    },
-    {
-      "title": "Trump overcomes O'Sullivan to reach UK semi-finals",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05T00:05:29Z",
-      "league": "all"
-    },
-    {
-      "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T23:36:57Z",
-      "league": "all"
-    },
-    {
-      "title": "Bradford beat seventh-tier Wimborne to book third-round spot",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9mrk027ywo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T23:23:04Z",
-      "league": "all"
-    },
-    {
-      "title": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
-      "date": "2026-12-04T23:05:26Z",
-      "league": "all"
-    },
-    {
-      "title": "European giants eye Donnarumma - Saturday's gossip",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T22:51:24Z",
-      "league": "all"
-    },
-    {
-      "title": "Van Dijk feels club museum visit helps players learn ‘good things and tragedy’ at Liverpool",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/04/virgil-van-dijk-club-museum-visit-helps-players-learn-liverpool",
-      "date": "2026-12-04T22:34:18Z",
       "league": "soccer"
-    },
-    {
-      "title": "Lani Pallister left frustrated after golden freestyle hat-trick: ‘I was chasing history’",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/05/lani-pallister-short-course-championships-swimming-1500m-freestyle-gold",
-      "date": "2026-12-04T22:32:52Z",
-      "league": "all"
-    },
-    {
-      "title": "Premier League news: Maresca tells Pro Ref to release tapes; Moyes restricted in hunt for striker",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-news-the-talk-manchester-city-arsenal-tottenham",
-      "date": "2026-12-04T22:31:02Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Biting row in heavyweight bout before McKenna defends title",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/c54gnwgrjmxvo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T22:18:42Z",
-      "league": "all"
-    },
-    {
-      "title": "Saudi official Alalshikh to revive interest in Derby takeover",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T21:58:19Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Rees-Zammit’s early double fires Bristol to impressive Prem victory against Bath",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/bath-bristol-prem-rugby-union-match-report",
-      "date": "2026-12-04T21:57:38Z",
-      "league": "all"
-    },
-    {
-      "title": "Livingston come from behind to beat Raith Rovers",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwe9k4zee1z3o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T21:55:35Z",
-      "league": "all"
-    },
-    {
-      "title": "Bristol hold off Bath to clinch impressive win",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvp86y9zp360o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T21:40:02Z",
-      "league": "all"
-    },
-    {
-      "title": "Ospreys humbled at home by champions Leinster",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq3dgm38ld83o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T21:38:54Z",
-      "league": "all"
-    },
-    {
-      "title": "Woods still off the pace but going in 'right direction'",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/c6m2lxdgjjx2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T20:50:21Z",
-      "league": "all"
-    },
-    {
-      "title": "Champions Cup set to be cut to 16 teams and adopt a knockout format from 2030",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/champions-cup-set-to-be-cut-to-16-teams-and-adopt-a-knockout-format-from-2030",
-      "date": "2026-12-04T20:00:06Z",
-      "league": "all"
-    },
-    {
-      "title": "Manchester United should be relegated. It would be good for football and good for the world | Barney Ronay",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/04/manchester-united-premier-league-relegation-glazers-pochettino",
-      "date": "2026-12-04T20:00:05Z",
-      "league": "all"
-    },
-    {
-      "title": "Javokhir Sindarov closes in on world chess title after nerve-searing Game 9 draw with Gukesh Dommaraju",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/world-chess-championship-2026-game-9-gukesh-sindarov-draw",
-      "date": "2026-12-04T19:35:56Z",
-      "league": "all"
-    },
-    {
-      "title": "Xabi Alonso struggles to silence critics before Chelsea’s key Liverpool test",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/04/chelsea-coach-xabi-alonso-critics-liverpool-premier-league",
-      "date": "2026-12-04T19:00:04Z",
-      "league": "all"
-    },
-    {
-      "title": "‘We cannot remain silent’: Senegal protest as Morocco dominate African awards",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/04/senegal-protest-morocco-africa-awards-ceremony-caf-afcon",
-      "date": "2026-12-04T18:52:35Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Fans will start to trust me when Man Utd win games - Pochettino",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T18:49:00Z",
-      "league": "all"
-    },
-    {
-      "title": "Premier League team news: predicted lineups for the weekend action",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/04/premier-league-team-news-predicted-lineups-weekend",
-      "date": "2026-12-04T18:12:32Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Verstappen’s rollercoaster ride ends on a high with more to come in 2027",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/verstappens-rollercoaster-ride-ends-on-a-high-with-more-to-come-in-2027",
-      "date": "2026-12-04T18:01:47Z",
-      "league": "all"
-    },
-    {
-      "title": "Sunderland in choppy waters as Jaissle eyes ‘big chance’ to end Newcastle’s wait",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/04/newcastle-sunderland-regis-le-bris-matthias-jaissle-premier-league",
-      "date": "2026-12-04T17:40:39Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Wilfried Nancy tapped to lead LAFC in first job since 33-day stint at Celtic",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/04/wilfried-nancy-lafc-mls-job-celtic",
-      "date": "2026-12-04T17:34:48Z",
-      "league": "soccer"
-    },
-    {
-      "title": "No Italian scorer in Serie A - a quirk or a warning?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T16:26:00Z",
-      "league": "soccer"
-    },
-    {
-      "title": "F1 season finale, big Premier League derbies and NFL action – follow with us",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/f1-season-finale-big-premier-league-derbies-and-nfl-action-follow-with-us",
-      "date": "2026-12-04T16:19:45Z",
-      "league": "all"
-    },
-    {
-      "title": "Wales ready to deliver in World Cup play-off",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T16:19:28Z",
-      "league": "soccer"
-    },
-    {
-      "title": "How Lucy Bronze uses gadgets and grit to set gold standard before 150th England cap",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/04/lucy-bronze-special-150th-england-cap",
-      "date": "2026-12-04T16:08:34Z",
-      "league": "all"
-    },
-    {
-      "title": "Makybe Diva’s three Melbourne Cups allegedly melted into gold bars",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/04/makybe-diva-melbourne-cups-allegedly-melted-into-gold-bars",
-      "date": "2026-12-04T16:06:11Z",
-      "league": "all"
     }
   ]
 }
