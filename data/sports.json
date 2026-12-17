@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T20:04:23Z",
+  "updated_at": "2026-12-17T23:41:59Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 10,
+  "sources_ok": 11,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -63,7 +63,7 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 0
+      "events": 1
     },
     {
       "id": "ucl",
@@ -1140,21 +1140,103 @@
         }
       ],
       "url": ""
+    },
+    {
+      "id": "sportsdb-2489592",
+      "league": "ligue1",
+      "name": "Brest vs Marseille",
+      "date": "2027-01-02T16:00:00Z",
+      "state": "upcoming",
+      "status": "NS",
+      "participants": [
+        {
+          "name": "Brest",
+          "score": ""
+        },
+        {
+          "name": "Marseille",
+          "score": ""
+        }
+      ],
+      "url": ""
     }
   ],
   "stories": [
     {
-      "title": "Panathinaikos v Brighton, Ajax v Getafe: Conference League: league phase finale – live",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
-      "date": "2026-12-17T19:51:21Z",
+      "title": "Third seed Price knocked out of World Championship",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T23:16:12Z",
       "league": "all"
     },
     {
-      "title": "Fleetwood Town v Everton: Carabao Cup quarter-final – live",
+      "title": "Wimbledon champion Marketa Vondrousova barred from Australian Open as a fan",
       "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
-      "date": "2026-12-17T19:47:55Z",
+      "url": "https://www.theguardian.com/sport/2026/dec/18/marketa-vondrousova-doping-ban-barred-from-attending-australian-open-2027",
+      "date": "2026-12-17T23:15:41Z",
+      "league": "all"
+    },
+    {
+      "title": "Vrancken's Hearts keep believing to secure landmark win",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T23:14:55Z",
+      "league": "all"
+    },
+    {
+      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T23:09:32Z",
+      "league": "all"
+    },
+    {
+      "title": "Gerwyn Price dumped out of World Darts in shock defeat to Raymond Smith",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
+      "date": "2026-12-17T23:00:34Z",
+      "league": "all"
+    },
+    {
+      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T22:30:26Z",
+      "league": "all"
+    },
+    {
+      "title": "Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe: Conference League: league phase finale – as it happened",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/live/2026/dec/17/conference-league-phase-finale-clockwatch-live-updates",
+      "date": "2026-12-17T22:22:46Z",
+      "league": "all"
+    },
+    {
+      "title": "Talksport commentator Nicholas apologises for suicide remark",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T22:05:43Z",
+      "league": "all"
+    },
+    {
+      "title": "Barry at the double as dominant Everton end Fleetwood’s Carabao Cup adventure",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
+      "date": "2026-12-17T21:57:43Z",
+      "league": "all"
+    },
+    {
+      "title": "Man Utd target defender Simakan - Friday's gossip",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T21:24:52Z",
+      "league": "all"
+    },
+    {
+      "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
+      "date": "2026-12-17T20:14:44Z",
       "league": "all"
     },
     {
@@ -1186,6 +1268,13 @@
       "league": "all"
     },
     {
+      "title": "ECB announces new framework to protect county game",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T18:56:35Z",
+      "league": "all"
+    },
+    {
       "title": "Olympic gold medallist Dixon dies aged 91",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo?at_medium=RSS&at_campaign=rss",
@@ -1200,17 +1289,17 @@
       "league": "soccer"
     },
     {
-      "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/motorsport/articles/ckwy99593lx8o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T18:14:55Z",
+      "title": "Asa Tribe ‘enjoying every minute’ of remarkable England debut in South Africa",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
+      "date": "2026-12-17T18:14:43Z",
       "league": "all"
     },
     {
-      "title": "Stephen Bunting relieved to ‘win ugly’ against Motomu Sakai at PDC World Darts",
+      "title": "Duckett and Gay offer glimpse of a new England before familiar clatter of wickets | Andy Bull",
       "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/17/stephen-bunting-relieved-win-motomu-sakai-gerwyn-price-pdc-world-darts",
-      "date": "2026-12-17T17:44:58Z",
+      "url": "https://www.theguardian.com/sport/2026/dec/17/for-two-happy-hours-it-was-possible-to-forget-who-england-have-been-and-dream-of-who-they-can-become",
+      "date": "2026-12-17T17:36:51Z",
       "league": "all"
     },
     {
@@ -1235,13 +1324,6 @@
       "league": "all"
     },
     {
-      "title": "Bunting wins scrappy affair to reach round two",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T16:58:12Z",
-      "league": "all"
-    },
-    {
       "title": "Paul Ince charged with assaulting a police officer and motoring offences",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/uk-news/2026/dec/17/paul-ince-charged-with-assaulting-a-police-officer-and-motoring-offences",
@@ -1256,7 +1338,7 @@
       "league": "soccer"
     },
     {
-      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+      "title": "Better than Sven's start but ultras unhappy - meet Serie A's shock leaders",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T16:29:22Z",
@@ -1267,13 +1349,6 @@
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2026/dec/17/cricket-ecb-financial-controls-penalties-deductions",
       "date": "2026-12-17T16:05:02Z",
-      "league": "all"
-    },
-    {
-      "title": "Nortje’s fiery spell revives South Africa after England openers’ fast start",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/17/headline",
-      "date": "2026-12-17T15:57:06Z",
       "league": "all"
     },
     {
@@ -1292,10 +1367,10 @@
     },
     {
       "title": "Edwards in Norwich frame as Canaries assess options",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T14:54:53Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Rangers' Neil out for two months after operation",
@@ -1319,13 +1394,6 @@
       "league": "soccer"
     },
     {
-      "title": "Talksport apologises for Nicholas' suicide remark",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T13:17:53Z",
-      "league": "all"
-    },
-    {
       "title": "Smith joins Hearn's expanding rugby stable",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss",
@@ -1334,10 +1402,10 @@
     },
     {
       "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino",
       "date": "2026-12-17T13:00:38Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "England's World Cup group stage TV picks revealed",
@@ -1361,24 +1429,10 @@
       "league": "all"
     },
     {
-      "title": "Fletcher has 'lot of potential' despite lack of Man Utd minutes",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T12:03:43Z",
-      "league": "soccer"
-    },
-    {
       "title": "How young defenders and wide areas will define MLS Cup for the Whitecaps and Revolution",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors",
       "date": "2026-12-17T12:00:38Z",
-      "league": "all"
-    },
-    {
-      "title": "Ferrari want 'confident humility' from new team boss",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T11:55:07Z",
       "league": "all"
     },
     {
@@ -1421,41 +1475,6 @@
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
       "date": "2026-12-17T10:25:31Z",
-      "league": "all"
-    },
-    {
-      "title": "Earps saves five penalties in London City shootout win",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T10:06:15Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Man City put three past Austria Vienna but miss out on top four",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6pqrrevpzw1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T10:02:11Z",
-      "league": "all"
-    },
-    {
-      "title": "Will Sheikh Mansour be forced to sell Man City?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T09:55:54Z",
-      "league": "all"
-    },
-    {
-      "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T09:49:31Z",
-      "league": "all"
-    },
-    {
-      "title": "Big-money signings are sustainable, says CEO - what's going on at PSL?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T08:47:00Z",
       "league": "all"
     }
   ]
