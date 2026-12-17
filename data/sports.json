@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T02:53:53Z",
+  "updated_at": "2026-12-17T08:58:09Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 11,
+  "sources_ok": 10,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -63,7 +63,7 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 1
+      "events": 0
     },
     {
       "id": "ucl",
@@ -1028,19 +1028,19 @@
       "url": ""
     },
     {
-      "id": "sportsdb-2592034",
+      "id": "sportsdb-2592035",
       "league": "nhl",
-      "name": "Vegas Golden Knights vs San Jose Sharks",
-      "date": "2026-12-17T03:00:00Z",
+      "name": "Tampa Bay Lightning vs Calgary Flames",
+      "date": "2026-12-18T00:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Vegas Golden Knights",
+          "name": "Tampa Bay Lightning",
           "score": ""
         },
         {
-          "name": "San Jose Sharks",
+          "name": "Calgary Flames",
           "score": ""
         }
       ],
@@ -1140,37 +1140,130 @@
         }
       ],
       "url": ""
-    },
-    {
-      "id": "sportsdb-2489592",
-      "league": "ligue1",
-      "name": "Brest vs Marseille",
-      "date": "2027-01-02T16:00:00Z",
-      "state": "upcoming",
-      "status": "NS",
-      "participants": [
-        {
-          "name": "Brest",
-          "score": ""
-        },
-        {
-          "name": "Marseille",
-          "score": ""
-        }
-      ],
-      "url": ""
     }
   ],
   "stories": [
     {
-      "title": "Australia v New Zealand: second men’s Test, day one – live",
+      "title": "South Africa v England: first men’s cricket Test, day one – live",
       "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates",
-      "date": "2026-12-17T02:35:41Z",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+      "date": "2026-12-17T08:51:52Z",
       "league": "all"
     },
     {
-      "title": "Beyoncé and beyond: Council grants RFU planning permission for more Twickenham concerts",
+      "title": "Big-money signings are sustainable, says PSL boss",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T08:47:00Z",
+      "league": "all"
+    },
+    {
+      "title": "The evolution of Arsenal - what is the next step for Arteta?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T08:43:19Z",
+      "league": "all"
+    },
+    {
+      "title": "New Zealand openers post record stand before Australia hit back in second Test",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/17/australia-new-zealand-second-test-day-one-report",
+      "date": "2026-12-17T08:29:44Z",
+      "league": "all"
+    },
+    {
+      "title": "Le Tissier dreaming of World Cup with England",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T08:14:46Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Greed is good? IPL and Pakistan league stage their own global cricket powerplay | Jonathan Liew",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/17/ipl-pakistan-league-franchise-powerplay-cricket",
+      "date": "2026-12-17T08:00:09Z",
+      "league": "all"
+    },
+    {
+      "title": "‘It’s chalk and cheese … David v Goliath’: Fleetwood hunt another Carabao Cup giantkilling",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/17/fleetwood-hunt-another-carabao-cup-giantkilling-everton",
+      "date": "2026-12-17T08:00:08Z",
+      "league": "all"
+    },
+    {
+      "title": "‘My confidence comes from me’: Charalampos Kostoulas on Brighton teething troubles and Batistuta comparisons",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/17/brighton-charalampos-kostoulas-interview-panathinaikos",
+      "date": "2026-12-17T08:00:07Z",
+      "league": "all"
+    },
+    {
+      "title": "The Spurs player who returned four months after brain surgery",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T07:59:07Z",
+      "league": "all"
+    },
+    {
+      "title": "Weekly sports quiz: Who won SPOTY team of the year?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/articles/cmjwjejddxp4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T07:55:01Z",
+      "league": "all"
+    },
+    {
+      "title": "Allianz Stadium to stage more events to boost revenue",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T07:43:18Z",
+      "league": "all"
+    },
+    {
+      "title": "Can Palmer salvage his season with Chelsea?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T07:13:29Z",
+      "league": "all"
+    },
+    {
+      "title": "Smith out of first Test with illness, Tribe debuts",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T07:11:59Z",
+      "league": "all"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T06:28:04Z",
+      "league": "all"
+    },
+    {
+      "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T06:24:11Z",
+      "league": "all"
+    },
+    {
+      "title": "I've always been called slow & now I know why - Joyce",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T06:20:18Z",
+      "league": "all"
+    },
+    {
+      "title": "Evans named BBC Wales Sports Personality of the Year 2026",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/motorsport/articles/c6rmg0mx341po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T06:00:20Z",
+      "league": "all"
+    },
+    {
+      "title": "Beyoncé and beyond: RFU granted planning permission for more Twickenham concerts",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2026/dec/16/richmond-council-grants-rfu-planning-permission-more-twickenham-concerts-rugby-union",
       "date": "2026-12-17T00:23:23Z",
@@ -1181,6 +1274,13 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T00:20:59Z",
+      "league": "all"
+    },
+    {
+      "title": "Australia v New Zealand - second Test scorecard",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T00:00:00Z",
       "league": "all"
     },
     {
@@ -1205,7 +1305,7 @@
       "league": "all"
     },
     {
-      "title": "Solid start for Humphries as flu-hit Barney beats Hayter",
+      "title": "Humphries wins as flu-hit Van Barneveld beats Hayter",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T23:22:16Z",
@@ -1247,13 +1347,6 @@
       "league": "all"
     },
     {
-      "title": "Vrancken demands 'top level' as Hearts enter defining four days",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T19:54:15Z",
-      "league": "soccer"
-    },
-    {
       "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
       "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
@@ -1268,13 +1361,6 @@
       "league": "all"
     },
     {
-      "title": "Peak South Africa pose daunting test for Fleming’s red-ball coaching bow with England",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/16/peak-south-africa-stephen-fleming-england-first-test",
-      "date": "2026-12-16T18:00:50Z",
-      "league": "all"
-    },
-    {
       "title": "Watford owner Pozzo in talks to sell Championship club",
       "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo?at_medium=RSS&at_campaign=rss",
@@ -1283,10 +1369,10 @@
     },
     {
       "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T17:57:44Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Some football clubs have looked to profit from associated charities, report claims",
@@ -1296,11 +1382,11 @@
       "league": "all"
     },
     {
-      "title": "After slow revolution, England run the Bullring",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T17:30:54Z",
-      "league": "all"
+      "title": "Clubs set to agree £220m Scottish Premiership TV rights deal",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/news/articles/cx7v2p2zj851o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-16T17:52:08Z",
+      "league": "soccer"
     },
     {
       "title": "Arsenal agree deal to appoint Cushing as manager",
@@ -1324,13 +1410,6 @@
       "league": "all"
     },
     {
-      "title": "Scheffler equals Woods record with fifth PGA Tour award",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/c6jd7mmm78yxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T16:38:16Z",
-      "league": "all"
-    },
-    {
       "title": "‘Create real drama’: Rory McIlroy to help design 2031 Ryder Cup course at Camiral",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2026/dec/16/golf-rory-mcilroy-design-2031-ryder-cup-course-camiral",
@@ -1339,10 +1418,10 @@
     },
     {
       "title": "Fifa to revamp Peace Prize after Trump controversy",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T16:06:39Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
@@ -1359,122 +1438,24 @@
       "league": "all"
     },
     {
-      "title": "Dundee won't rush finding Pressley's successor - Longwell",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T15:54:07Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Batter McKinney ruled out of England tour",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T15:26:19Z",
-      "league": "all"
-    },
-    {
-      "title": "Five sports added to Ahmedabad Commonwealth Games",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/articles/cwrkgy517xj4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T15:05:52Z",
-      "league": "all"
-    },
-    {
       "title": "Arsenal won Premier League in 2025-26 despite heading top-tier injury table",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-won-premier-league-despite-also-heading-injury-table",
       "date": "2026-12-16T15:00:42Z",
-      "league": "all"
-    },
-    {
-      "title": "Arsenal won title despite most injuries in Europe",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T15:00:09Z",
       "league": "soccer"
-    },
-    {
-      "title": "McIlroy to co-design course to host 2031 Ryder Cup",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/c699ezdydz7jo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T13:46:17Z",
-      "league": "all"
     },
     {
       "title": "Man City will still qualify for Europe if they win EFL Cup",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T13:25:47Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Newcastle United announce plan to build new stadium",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T13:03:29Z",
-      "league": "all"
-    },
-    {
-      "title": "RFU warns Cleall for verbally abusing ex-England team-mate",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6p3eg0vp870o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T12:51:29Z",
-      "league": "all"
-    },
-    {
-      "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park",
-      "date": "2026-12-16T12:16:01Z",
-      "league": "soccer"
-    },
-    {
-      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/16/west-ham-co-owner-david-sullivan-sexual-misconduct-claims",
-      "date": "2026-12-16T12:14:21Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Demise of Oakland Roots speaks to US soccer’s lack of concern for community",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/16/demise-of-oakland-roots-speaks-to-us-soccers-lack-of-concern-for-community",
-      "date": "2026-12-16T10:00:35Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Boxer Khelif wins first fight since Olympic controversy",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T09:35:20Z",
-      "league": "all"
-    },
-    {
-      "title": "Baker becomes IPL's most expensive England player & Stokes returns",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T09:14:47Z",
-      "league": "all"
-    },
-    {
-      "title": "Better than the MVP: Here are the MLS stats Messi doesn’t lead, and who does",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/16/lionel-messi-statistics-leaders-mls-gradient",
-      "date": "2026-12-16T09:00:34Z",
-      "league": "soccer"
-    },
-    {
-      "title": "The Knicks waited 53 years for a championship. How did it all go wrong so quickly?",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/16/new-york-knicks-nba-title-defense-hangover-james-dolan-controversy",
-      "date": "2026-12-16T09:00:33Z",
-      "league": "all"
-    },
-    {
-      "title": "No win in nine - can O'Neil save big-spending Ipswich?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T08:23:02Z",
       "league": "soccer"
     }
   ]
