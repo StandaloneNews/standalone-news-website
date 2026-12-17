@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-16T22:48:10Z",
+  "updated_at": "2026-12-17T02:53:53Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 10,
+  "sources_ok": 11,
   "sources_attempted": 38,
   "leagues": [
     {
       "id": "ufc",
       "name": "UFC",
-      "events": 5
+      "events": 6
     },
     {
       "id": "nfl",
@@ -63,7 +63,7 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 0
+      "events": 1
     },
     {
       "id": "ucl",
@@ -836,6 +836,160 @@
       "source": "MMA Fighting event schedule"
     },
     {
+      "id": "mma-20270220-ufc-337-strickland-vs-imavov-2",
+      "league": "ufc",
+      "name": "UFC 337: Strickland vs. Imavov 2",
+      "date": "2027-02-20T00:00:00Z",
+      "date_only": true,
+      "state": "upcoming",
+      "status": "Event date confirmed · Start time TBD",
+      "participants": [],
+      "fights": [
+        {
+          "fighters": [
+            {
+              "name": "Sean Strickland",
+              "score": ""
+            },
+            {
+              "name": "Nassourdine Imavov 2",
+              "score": ""
+            }
+          ],
+          "state": "upcoming",
+          "detail": "Scheduled"
+        },
+        {
+          "fighters": [
+            {
+              "name": "Jorge Masvidal",
+              "score": ""
+            },
+            {
+              "name": "Mike Perry",
+              "score": ""
+            }
+          ],
+          "state": "upcoming",
+          "detail": "Scheduled"
+        },
+        {
+          "fighters": [
+            {
+              "name": "Caio Borralho",
+              "score": ""
+            },
+            {
+              "name": "Gregory Rodrigues",
+              "score": ""
+            }
+          ],
+          "state": "upcoming",
+          "detail": "Scheduled"
+        },
+        {
+          "fighters": [
+            {
+              "name": "Charles Jourdain",
+              "score": ""
+            },
+            {
+              "name": "Rob Font",
+              "score": ""
+            }
+          ],
+          "state": "upcoming",
+          "detail": "Scheduled"
+        },
+        {
+          "fighters": [
+            {
+              "name": "Maycee Barber",
+              "score": ""
+            },
+            {
+              "name": "Carli Judice",
+              "score": ""
+            }
+          ],
+          "state": "upcoming",
+          "detail": "Scheduled"
+        },
+        {
+          "fighters": [
+            {
+              "name": "Anthony Wint",
+              "score": ""
+            },
+            {
+              "name": "Allen Frye",
+              "score": ""
+            }
+          ],
+          "state": "upcoming",
+          "detail": "Scheduled"
+        },
+        {
+          "fighters": [
+            {
+              "name": "Ryan Gandra",
+              "score": ""
+            },
+            {
+              "name": "Brunno Ferreira",
+              "score": ""
+            }
+          ],
+          "state": "upcoming",
+          "detail": "Scheduled"
+        },
+        {
+          "fighters": [
+            {
+              "name": "Billy Quarantillo",
+              "score": ""
+            },
+            {
+              "name": "Adam Livingston",
+              "score": ""
+            }
+          ],
+          "state": "upcoming",
+          "detail": "Scheduled"
+        },
+        {
+          "fighters": [
+            {
+              "name": "Mike Davis",
+              "score": ""
+            },
+            {
+              "name": "Richie Miranda",
+              "score": ""
+            }
+          ],
+          "state": "upcoming",
+          "detail": "Scheduled"
+        },
+        {
+          "fighters": [
+            {
+              "name": "Luis Hernandez",
+              "score": ""
+            },
+            {
+              "name": "Mickey Gall",
+              "score": ""
+            }
+          ],
+          "state": "upcoming",
+          "detail": "Scheduled"
+        }
+      ],
+      "url": "https://www.mmafighting.com/schedule",
+      "source": "MMA Fighting event schedule"
+    },
+    {
       "id": "sportsdb-2475582",
       "league": "nfl",
       "name": "Los Angeles Chargers vs San Francisco 49ers",
@@ -855,38 +1009,38 @@
       "url": ""
     },
     {
-      "id": "sportsdb-2602017",
+      "id": "sportsdb-2602030",
       "league": "nba",
-      "name": "Boston Celtics vs Washington Wizards",
-      "date": "2026-12-17T00:00:00Z",
+      "name": "Indiana Pacers vs Portland Trail Blazers",
+      "date": "2026-12-18T00:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Boston Celtics",
+          "name": "Indiana Pacers",
           "score": ""
         },
         {
-          "name": "Washington Wizards",
+          "name": "Portland Trail Blazers",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2592031",
+      "id": "sportsdb-2592034",
       "league": "nhl",
-      "name": "Philadelphia Flyers vs New York Rangers",
-      "date": "2026-12-17T00:30:00Z",
+      "name": "Vegas Golden Knights vs San Jose Sharks",
+      "date": "2026-12-17T03:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Philadelphia Flyers",
+          "name": "Vegas Golden Knights",
           "score": ""
         },
         {
-          "name": "New York Rangers",
+          "name": "San Jose Sharks",
           "score": ""
         }
       ],
@@ -986,9 +1140,84 @@
         }
       ],
       "url": ""
+    },
+    {
+      "id": "sportsdb-2489592",
+      "league": "ligue1",
+      "name": "Brest vs Marseille",
+      "date": "2027-01-02T16:00:00Z",
+      "state": "upcoming",
+      "status": "NS",
+      "participants": [
+        {
+          "name": "Brest",
+          "score": ""
+        },
+        {
+          "name": "Marseille",
+          "score": ""
+        }
+      ],
+      "url": ""
     }
   ],
   "stories": [
+    {
+      "title": "Australia v New Zealand: second men’s Test, day one – live",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates",
+      "date": "2026-12-17T02:35:41Z",
+      "league": "all"
+    },
+    {
+      "title": "Beyoncé and beyond: Council grants RFU planning permission for more Twickenham concerts",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/16/richmond-council-grants-rfu-planning-permission-more-twickenham-concerts-rugby-union",
+      "date": "2026-12-17T00:23:23Z",
+      "league": "all"
+    },
+    {
+      "title": "Why Arsenal & Man City enter play-offs without fear",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T00:20:59Z",
+      "league": "all"
+    },
+    {
+      "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-16T23:56:54Z",
+      "league": "all"
+    },
+    {
+      "title": "Humphries takes first step on PDC World Darts collision course with Littler",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/16/humphries-takes-first-step-on-pdc-world-darts-collision-course-with-littler",
+      "date": "2026-12-16T23:36:13Z",
+      "league": "all"
+    },
+    {
+      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-16T23:24:15Z",
+      "league": "all"
+    },
+    {
+      "title": "Solid start for Humphries as flu-hit Barney beats Hayter",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-16T23:22:16Z",
+      "league": "all"
+    },
+    {
+      "title": "Hearn considering offers for Matchroom Sport",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/articles/c6vg22wv0eqxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-16T22:52:08Z",
+      "league": "all"
+    },
     {
       "title": "Shaw helps see off Austria Vienna but Manchester City must settle for WCL playoffs",
       "source": "The Guardian Sport",
@@ -1005,16 +1234,9 @@
     },
     {
       "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
-      "source": "The Guardian Football",
+      "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
       "date": "2026-12-16T21:41:46Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Man Utd target Schlotterbeck move - Thursday's gossip",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T20:49:20Z",
       "league": "all"
     },
     {
@@ -1033,23 +1255,16 @@
     },
     {
       "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T19:05:54Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Welsh teams 'not a serious option' to join Prem",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T18:28:51Z",
-      "league": "all"
-    },
-    {
-      "title": "India to tour Ireland for first time in 21 years",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T18:12:38Z",
       "league": "all"
     },
     {
@@ -1089,30 +1304,23 @@
     },
     {
       "title": "Arsenal agree deal to appoint Cushing as manager",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T17:22:44Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Arsenal Women agree deal to take Nick Cushing from Denver Summit as head coach",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/16/arsenal-women-nick-cushing-head-coach-denver-summit",
       "date": "2026-12-16T17:17:47Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Pochettino’s horse racing venture revives Manchester United’s Rock Of Gibraltar ghosts",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/football/2026/dec/16/mauricio-pochettino-horse-racing-bug-rock-of-gibraltar-manchester-united-fans",
       "date": "2026-12-16T17:11:03Z",
-      "league": "all"
-    },
-    {
-      "title": "Shock exit for Rock but Doets survives double trouble",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T17:06:55Z",
       "league": "all"
     },
     {
@@ -1158,13 +1366,6 @@
       "league": "soccer"
     },
     {
-      "title": "TNT keeps Premier League and Prem Rugby in UK but Champions League nears Paramount+ switch",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/16/tnt-sports-premier-league-prem-rugby-champions-league-paramount",
-      "date": "2026-12-16T15:36:32Z",
-      "league": "soccer"
-    },
-    {
       "title": "Batter McKinney ruled out of England tour",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
@@ -1191,13 +1392,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cqn4e9kmmd7ro?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T15:00:09Z",
       "league": "soccer"
-    },
-    {
-      "title": "Fast-rising Sonny Baker becomes IPL’s most expensive England player",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/16/england-sonny-baker-signed-delhi-capitals-ipl-auction-cricket",
-      "date": "2026-12-16T14:12:48Z",
-      "league": "all"
     },
     {
       "title": "McIlroy to co-design course to host 2031 Ryder Cup",
@@ -1229,10 +1423,10 @@
     },
     {
       "title": "Newcastle confirm plan to leave St James’ Park for new £1.3bn Leazes Park stadium",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/16/newcastle-plan-new-stadium-leave-st-james-park-1bn-leazes-park",
       "date": "2026-12-16T12:16:01Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims",
@@ -1282,27 +1476,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/c5y4jz22v4lro?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T08:23:02Z",
       "league": "soccer"
-    },
-    {
-      "title": "Court case has gone away but rugby’s mounting fears over brain injuries have not | Michael Aylwin",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/16/court-case-rugby-union-league-mounting-problem-brain-injured-players",
-      "date": "2026-12-16T08:00:33Z",
-      "league": "all"
-    },
-    {
-      "title": "Manchester United’s Eva Olid: ‘I hate people who prejudge and don’t give opportunities’",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/16/manchester-united-eva-olid-coach-wsl",
-      "date": "2026-12-16T08:00:32Z",
-      "league": "all"
-    },
-    {
-      "title": "Do Liverpool have a big enough squad to compete on all fronts?",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/16/liverpool-squad-andoni-iraola-premier-league-europe-cups-opta",
-      "date": "2026-12-16T08:00:32Z",
-      "league": "all"
     }
   ]
 }
