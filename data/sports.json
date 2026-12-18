@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T02:48:27Z",
+  "updated_at": "2026-12-18T08:54:42Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 10,
+  "sources_ok": 11,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -63,7 +63,7 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 0
+      "events": 1
     },
     {
       "id": "ucl",
@@ -1140,14 +1140,110 @@
         }
       ],
       "url": ""
+    },
+    {
+      "id": "sportsdb-2489592",
+      "league": "ligue1",
+      "name": "Brest vs Marseille",
+      "date": "2027-01-02T16:00:00Z",
+      "state": "upcoming",
+      "status": "NS",
+      "participants": [
+        {
+          "name": "Brest",
+          "score": ""
+        },
+        {
+          "name": "Marseille",
+          "score": ""
+        }
+      ],
+      "url": ""
     }
   ],
   "stories": [
     {
-      "title": "Australia v New Zealand: second men’s Test, day two – live",
+      "title": "South Africa v England: first men’s cricket Test, day two – live",
       "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
-      "date": "2026-12-18T02:38:31Z",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/18/south-africa-v-england-first-cricket-test-day-two-live-score-updates",
+      "date": "2026-12-18T08:44:08Z",
+      "league": "all"
+    },
+    {
+      "title": "Travis Head in rare air in Adelaide but little separates Australia and New Zealand",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/18/australia-new-zealand-travis-head-second-test-day-two-report",
+      "date": "2026-12-18T08:31:48Z",
+      "league": "all"
+    },
+    {
+      "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cme8770r5y50o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T08:15:28Z",
+      "league": "soccer"
+    },
+    {
+      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T08:13:49Z",
+      "league": "all"
+    },
+    {
+      "title": "Brazil striker Endrick wants to leave Real Madrid",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T08:02:40Z",
+      "league": "all"
+    },
+    {
+      "title": "Sports quiz of the week: festive football, darts drama and a special signing",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/18/sports-quiz-week-football-boxing-cricket-athletics-darts-rugby-golf",
+      "date": "2026-12-18T08:00:04Z",
+      "league": "all"
+    },
+    {
+      "title": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
+      "date": "2026-12-18T08:00:04Z",
+      "league": "all"
+    },
+    {
+      "title": "Hastings international chess tournament assembles strong field as it celebrates 100th edition",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/18/hastings-international-chess-tournament-strong-field-100th-edition",
+      "date": "2026-12-18T08:00:02Z",
+      "league": "all"
+    },
+    {
+      "title": "‘Football is never linear’: Jaidon Anthony on Hackney cage football, wing play and Brentford",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/18/jaidon-anthony-interview-brentford",
+      "date": "2026-12-18T08:00:02Z",
+      "league": "all"
+    },
+    {
+      "title": "Trainers’ title winner Andrew Balding: ‘I’ve got a bit to go before I’m worthy of Desert Island Discs’",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/18/andrew-balding-trainer-horse-racing-interview",
+      "date": "2026-12-18T08:00:01Z",
+      "league": "all"
+    },
+    {
+      "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T07:11:21Z",
+      "league": "all"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T06:31:14Z",
       "league": "all"
     },
     {
@@ -1229,10 +1325,10 @@
     },
     {
       "title": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
       "date": "2026-12-17T20:14:44Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
@@ -1284,13 +1380,6 @@
       "league": "soccer"
     },
     {
-      "title": "Duckett and Gay offer glimpse of a new England before familiar clatter of wickets | Andy Bull",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/17/for-two-happy-hours-it-was-possible-to-forget-who-england-have-been-and-dream-of-who-they-can-become",
-      "date": "2026-12-17T17:36:51Z",
-      "league": "all"
-    },
-    {
       "title": "Sutton's predictions v Mr Blobby & The Wild Things",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss",
@@ -1299,10 +1388,10 @@
     },
     {
       "title": "Willie Johnston obituary",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/17/willie-johnston-obituary",
       "date": "2026-12-17T17:19:43Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
@@ -1319,14 +1408,7 @@
       "league": "all"
     },
     {
-      "title": "Football Daily",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sounds/play/m00361tt?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T16:37:00Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Better than Sven's start but ultras unhappy - meet Serie A's shock leaders",
+      "title": "Better than Eriksson's start but ultras unhappy - Serie A's shock leaders",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T16:29:22Z",
@@ -1337,13 +1419,6 @@
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2026/dec/17/cricket-ecb-financial-controls-penalties-deductions",
       "date": "2026-12-17T16:05:02Z",
-      "league": "all"
-    },
-    {
-      "title": "Nortje derails England's solid start to Fleming era",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T15:43:03Z",
       "league": "all"
     },
     {
@@ -1361,13 +1436,6 @@
       "league": "soccer"
     },
     {
-      "title": "Rangers' Neil out for two months after operation",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T14:20:42Z",
-      "league": "soccer"
-    },
-    {
       "title": "‘I wouldn’t change the hardships’: Lani Pallister on overcoming an eating disorder to pave way for a near-perfect season",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2026/dec/17/lani-pallister-eating-disorder-near-perfect-season",
@@ -1380,13 +1448,6 @@
       "url": "https://www.theguardian.com/football/video/2026/dec/17/league-cup-quarter-finals-and-newcastles-grand-plans-football-weekly-video",
       "date": "2026-12-17T13:50:56Z",
       "league": "soccer"
-    },
-    {
-      "title": "Smith joins Hearn's expanding rugby stable",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T13:17:33Z",
-      "league": "all"
     },
     {
       "title": "Manchester United playing the right tune to be the Premier League’s Christmas No 20 | Max Rushden",
@@ -1414,48 +1475,6 @@
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts",
       "date": "2026-12-17T12:10:37Z",
-      "league": "all"
-    },
-    {
-      "title": "How young defenders and wide areas will define MLS Cup for the Whitecaps and Revolution",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors",
-      "date": "2026-12-17T12:00:38Z",
-      "league": "all"
-    },
-    {
-      "title": "Russo scores hat-trick as Arsenal thrash Inter",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T11:53:02Z",
-      "league": "all"
-    },
-    {
-      "title": "The Football Daily Christmas Awards 2026",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/17/the-football-daily-christmas-awards-2026",
-      "date": "2026-12-17T11:30:40Z",
-      "league": "all"
-    },
-    {
-      "title": "Belgian FA considers legal action against Fifa over Balogun",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T11:05:43Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Wenger to ignore break clause and stay at Fifa after criticising Infantino plan",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/17/arsene-wenger-to-stay-at-fifa-break-clause-contract-gianni-infantino",
-      "date": "2026-12-17T11:00:40Z",
-      "league": "all"
-    },
-    {
-      "title": "McIlroy goes close to hole-in-one with putter",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T10:44:15Z",
       "league": "all"
     }
   ]
