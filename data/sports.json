@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17T23:41:59Z",
+  "updated_at": "2026-12-18T02:48:27Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 11,
+  "sources_ok": 10,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -63,7 +63,7 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 1
+      "events": 0
     },
     {
       "id": "ucl",
@@ -990,57 +990,57 @@
       "source": "MMA Fighting event schedule"
     },
     {
-      "id": "sportsdb-2475582",
+      "id": "sportsdb-2475583",
       "league": "nfl",
-      "name": "Los Angeles Chargers vs San Francisco 49ers",
-      "date": "2026-12-18T01:15:00Z",
+      "name": "Philadelphia Eagles vs Seattle Seahawks",
+      "date": "2026-12-19T22:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Los Angeles Chargers",
+          "name": "Philadelphia Eagles",
           "score": ""
         },
         {
-          "name": "San Francisco 49ers",
+          "name": "Seattle Seahawks",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2602030",
+      "id": "sportsdb-2602033",
       "league": "nba",
-      "name": "Indiana Pacers vs Portland Trail Blazers",
-      "date": "2026-12-18T00:00:00Z",
+      "name": "Washington Wizards vs New York Knicks",
+      "date": "2026-12-19T00:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Indiana Pacers",
+          "name": "Washington Wizards",
           "score": ""
         },
         {
-          "name": "Portland Trail Blazers",
+          "name": "New York Knicks",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2592035",
+      "id": "sportsdb-2592043",
       "league": "nhl",
-      "name": "Tampa Bay Lightning vs Calgary Flames",
-      "date": "2026-12-18T00:00:00Z",
+      "name": "Ottawa Senators vs Chicago Blackhawks",
+      "date": "2026-12-18T18:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Tampa Bay Lightning",
+          "name": "Ottawa Senators",
           "score": ""
         },
         {
-          "name": "Calgary Flames",
+          "name": "Chicago Blackhawks",
           "score": ""
         }
       ],
@@ -1140,28 +1140,23 @@
         }
       ],
       "url": ""
-    },
-    {
-      "id": "sportsdb-2489592",
-      "league": "ligue1",
-      "name": "Brest vs Marseille",
-      "date": "2027-01-02T16:00:00Z",
-      "state": "upcoming",
-      "status": "NS",
-      "participants": [
-        {
-          "name": "Brest",
-          "score": ""
-        },
-        {
-          "name": "Marseille",
-          "score": ""
-        }
-      ],
-      "url": ""
     }
   ],
   "stories": [
+    {
+      "title": "Australia v New Zealand: second men’s Test, day two – live",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/18/australia-v-new-zealand-second-test-day-two-cricket-adelaide-oval-live-updates",
+      "date": "2026-12-18T02:38:31Z",
+      "league": "all"
+    },
+    {
+      "title": "Premier League: 10 things to look out for this weekend",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+      "date": "2026-12-18T00:01:51Z",
+      "league": "all"
+    },
     {
       "title": "Third seed Price knocked out of World Championship",
       "source": "BBC Sport",
@@ -1287,13 +1282,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/17/police-called-after-masked-man-invades-bayern-munichs-training-ground",
       "date": "2026-12-17T18:33:56Z",
       "league": "soccer"
-    },
-    {
-      "title": "Asa Tribe ‘enjoying every minute’ of remarkable England debut in South Africa",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/17/tribe-enjoying-every-minute-of-remarkable-england-debut-against-south-africa",
-      "date": "2026-12-17T18:14:43Z",
-      "league": "all"
     },
     {
       "title": "Duckett and Gay offer glimpse of a new England before familiar clatter of wickets | Andy Bull",
@@ -1468,13 +1456,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T10:44:15Z",
-      "league": "all"
-    },
-    {
-      "title": "Manchester United target Al-Nassr’s £45m centre-back Mohamed Simakan",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-target-al-nassr-mohamed-simakan-transfer",
-      "date": "2026-12-17T10:25:31Z",
       "league": "all"
     }
   ]
