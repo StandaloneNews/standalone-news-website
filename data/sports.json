@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T23:45:41Z",
+  "updated_at": "2026-12-19T02:45:13Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 11,
+  "sources_ok": 10,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -63,7 +63,7 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 1
+      "events": 0
     },
     {
       "id": "ucl",
@@ -1009,57 +1009,57 @@
       "url": ""
     },
     {
-      "id": "sportsdb-2602033",
+      "id": "sportsdb-2602045",
       "league": "nba",
-      "name": "Washington Wizards vs New York Knicks",
-      "date": "2026-12-19T00:00:00Z",
+      "name": "Charlotte Hornets vs Portland Trail Blazers",
+      "date": "2026-12-19T23:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Washington Wizards",
+          "name": "Charlotte Hornets",
           "score": ""
         },
         {
-          "name": "New York Knicks",
+          "name": "Portland Trail Blazers",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2592045",
+      "id": "sportsdb-2592050",
       "league": "nhl",
-      "name": "New York Rangers vs Nashville Predators",
-      "date": "2026-12-19T00:00:00Z",
+      "name": "Vegas Golden Knights vs New York Islanders",
+      "date": "2026-12-19T03:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "New York Rangers",
+          "name": "Vegas Golden Knights",
           "score": ""
         },
         {
-          "name": "Nashville Predators",
+          "name": "New York Islanders",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2649738",
+      "id": "sportsdb-2649889",
       "league": "ncaaf",
-      "name": "BYU vs Indiana",
-      "date": "2026-12-19T01:00:00Z",
+      "name": "Tennessee vs Iowa",
+      "date": "2026-12-19T17:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "BYU",
+          "name": "Tennessee",
           "score": ""
         },
         {
-          "name": "Indiana",
+          "name": "Iowa",
           "score": ""
         }
       ],
@@ -1140,28 +1140,23 @@
         }
       ],
       "url": ""
-    },
-    {
-      "id": "sportsdb-2489592",
-      "league": "ligue1",
-      "name": "Brest vs Marseille",
-      "date": "2027-01-02T16:00:00Z",
-      "state": "upcoming",
-      "status": "NS",
-      "participants": [
-        {
-          "name": "Brest",
-          "score": ""
-        },
-        {
-          "name": "Marseille",
-          "score": ""
-        }
-      ],
-      "url": ""
     }
   ],
   "stories": [
+    {
+      "title": "Australia v New Zealand: second men’s Test, day three – live",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/19/australia-v-new-zealand-second-test-day-three-cricket-adelaide-oval-live-updates",
+      "date": "2026-12-19T02:34:22Z",
+      "league": "all"
+    },
+    {
+      "title": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
+      "date": "2026-12-19T02:33:12Z",
+      "league": "all"
+    },
     {
       "title": "Fallon Sherrock falls at first hurdle at PDC world darts with defeat against Barry",
       "source": "The Guardian Sport",
@@ -1297,10 +1292,10 @@
     },
     {
       "title": "Premier League team news: predicted lineups for the weekend action",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action",
       "date": "2026-12-18T17:24:28Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
@@ -1461,20 +1456,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-18T10:23:24Z",
-      "league": "all"
-    },
-    {
-      "title": "Why the Scottish Premiership is Europe's most entertaining league",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-18T10:04:51Z",
-      "league": "soccer"
-    },
-    {
-      "title": "NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins",
-      "date": "2026-12-18T10:00:04Z",
       "league": "all"
     }
   ]
