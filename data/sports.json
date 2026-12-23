@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T14:27:03Z",
+  "updated_at": "2026-12-23T20:03:16Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
   "sources_ok": 10,
@@ -204,20 +204,6 @@
         {
           "fighters": [
             {
-              "name": "John Garza",
-              "score": ""
-            },
-            {
-              "name": "Toshiomi Kazama",
-              "score": ""
-            }
-          ],
-          "state": "upcoming",
-          "detail": "Scheduled"
-        },
-        {
-          "fighters": [
-            {
               "name": "Steven Asplund",
               "score": ""
             },
@@ -246,11 +232,25 @@
         {
           "fighters": [
             {
-              "name": "Sam Hughes",
+              "name": "Ryan Spann",
               "score": ""
             },
             {
-              "name": "Karolina Kowalkiewicz",
+              "name": "Louie Sutherland",
+              "score": ""
+            }
+          ],
+          "state": "upcoming",
+          "detail": "Scheduled"
+        },
+        {
+          "fighters": [
+            {
+              "name": "Alden Coria",
+              "score": ""
+            },
+            {
+              "name": "Michael Aljarouj",
               "score": ""
             }
           ],
@@ -1047,19 +1047,19 @@
       "url": ""
     },
     {
-      "id": "sportsdb-2653250",
+      "id": "sportsdb-2653251",
       "league": "ncaaf",
-      "name": "Jacksonville State vs Louisiana",
-      "date": "2026-12-23T19:00:00Z",
+      "name": "Air Force vs UTSA",
+      "date": "2026-12-23T22:30:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Jacksonville State",
+          "name": "Air Force",
           "score": ""
         },
         {
-          "name": "Louisiana",
+          "name": "UTSA",
           "score": ""
         }
       ],
@@ -1144,11 +1144,130 @@
   ],
   "stories": [
     {
+      "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+      "date": "2026-12-23T19:54:29Z",
+      "league": "all"
+    },
+    {
+      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T19:20:34Z",
+      "league": "all"
+    },
+    {
+      "title": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
+      "date": "2026-12-23T19:00:40Z",
+      "league": "all"
+    },
+    {
+      "title": "Doumbe charges Paul at chaotic weigh-in",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/c8933y353ygxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T17:53:47Z",
+      "league": "all"
+    },
+    {
+      "title": "Who is in Ballon d'Or contention at halfway point?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T17:45:27Z",
+      "league": "all"
+    },
+    {
+      "title": "Firefighter & guide-dog raiser Soutar battles through",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T17:24:29Z",
+      "league": "all"
+    },
+    {
+      "title": "Oxford given January transfer fee restriction",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T16:07:33Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T15:59:43Z",
+      "league": "all"
+    },
+    {
+      "title": "Palmer's mansion burgled during Chelsea match",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T15:58:56Z",
+      "league": "all"
+    },
+    {
+      "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T15:53:52Z",
+      "league": "soccer"
+    },
+    {
+      "title": "New York Cosmos to cease operations amid unpaid wages and ownership breakdown",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/23/new-york-cosmos-usl-cease-operations",
+      "date": "2026-12-23T15:51:03Z",
+      "league": "all"
+    },
+    {
+      "title": "Ekitike, Bradley recovery 'slower than expected' - Iraola",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqm22yl2gp78o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T15:34:40Z",
+      "league": "all"
+    },
+    {
+      "title": "Promes drug smuggling sentence extended",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T15:32:59Z",
+      "league": "all"
+    },
+    {
+      "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T15:07:09Z",
+      "league": "all"
+    },
+    {
+      "title": "Ollie Robinson says England are a stronger team without Stokes in bowling lineup",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/23/ollie-robinson-england-stronger-team-without-ben-stokes-cricket",
+      "date": "2026-12-23T15:00:35Z",
+      "league": "all"
+    },
+    {
+      "title": "Why are players complaining of an Ally Pally draught?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T14:04:10Z",
+      "league": "all"
+    },
+    {
       "title": "In an age of endless scrolling, Test cricket seems out of step with the times. But there is an understated beauty in its languid pace | Shadi Khan Saif",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/commentisfree/2026/dec/24/in-an-age-of-endless-scrolling-test-cricket-seems-out-of-step-with-the-times-but-there-is-an-understated-beauty-in-its-languid-pace",
       "date": "2026-12-23T14:00:36Z",
       "league": "all"
+    },
+    {
+      "title": "Cole Palmer’s home burgled during Chelsea’s defeat by Aston Villa",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/23/cole-palmer-home-burgled-chelsea-defeat-aston-villa",
+      "date": "2026-12-23T13:45:47Z",
+      "league": "soccer"
     },
     {
       "title": "It's been agreed about half the penalties were possibly incorrect - Baxter",
@@ -1163,13 +1282,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-23T13:37:35Z",
       "league": "soccer"
-    },
-    {
-      "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-23T13:33:43Z",
-      "league": "all"
     },
     {
       "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
@@ -1187,10 +1299,10 @@
     },
     {
       "title": "Former Netherlands footballer Quincy Promes jailed for eight years over drug smuggling and stabbing",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/23/former-netherlands-footballer-quincy-promes-jailed-drug-smuggling-stabbing",
       "date": "2026-12-23T13:05:42Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
@@ -1235,13 +1347,6 @@
       "league": "all"
     },
     {
-      "title": "The 100 best footballers of 2026: put your questions to our football team",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-      "date": "2026-12-23T12:00:32Z",
-      "league": "soccer"
-    },
-    {
       "title": "'It could have been Wales' - Ireland's Beirne on unlikely rise",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yy50vz3gyo?at_medium=RSS&at_campaign=rss",
@@ -1264,23 +1369,16 @@
     },
     {
       "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-23T11:14:22Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "The Spin | The men’s Test cricket team of the year: from KL Rahul to Mohammad Abbas",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2026/dec/23/mens-test-cricket-team-of-the-year-2026",
       "date": "2026-12-23T10:29:12Z",
-      "league": "all"
-    },
-    {
-      "title": "Palmer's mansion burgled during Chelsea match",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-23T10:14:32Z",
       "league": "all"
     },
     {
@@ -1291,14 +1389,14 @@
       "league": "all"
     },
     {
-      "title": "Baseball wants to be the NFL. It should be careful what it wishes for",
+      "title": "Baseball wants to be the NFL. It should be careful what it wishes for | Howard Bryant",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2026/dec/23/mlb-lockout-salary-cap-baseball-owners-nfl-labor",
       "date": "2026-12-23T09:00:31Z",
       "league": "all"
     },
     {
-      "title": "Robinson ranked best bowler in world - two years after nearly retiring",
+      "title": "Robinson ranked world's best bowler - two years after nearly retiring",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-23T08:45:50Z",
@@ -1359,104 +1457,6 @@
       "url": "https://www.theguardian.com/football/2026/dec/23/after-review-a-clear-and-obvious-history-of-footballs-first-decade-with-var",
       "date": "2026-12-23T06:00:25Z",
       "league": "all"
-    },
-    {
-      "title": "Penisgate, Clicky Ponting and Man City: the year cheating rows consumed sport",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/23/penisgate-clicky-ponting-and-man-city-the-year-cheating-rows-consumed-sport",
-      "date": "2026-12-23T06:00:24Z",
-      "league": "all"
-    },
-    {
-      "title": "Las Vegas expansion team to join NBA for 2029-30 season after unanimous vote",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
-      "date": "2026-12-23T01:09:34Z",
-      "league": "all"
-    },
-    {
-      "title": "Former Australia tennis prodigy Akira Santillan handed record seven-year doping ban",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/23/former-australia-tennis-prodigy-akira-santillan-seven-year-doping-ban",
-      "date": "2026-12-22T23:45:03Z",
-      "league": "all"
-    },
-    {
-      "title": "Flying Scotsman Gary Anderson steamrolls Michael Smith in battle of former champions",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/22/darts-pdc-world-championship-round-two-gary-anderson-beats-michael-smith",
-      "date": "2026-12-22T23:09:42Z",
-      "league": "all"
-    },
-    {
-      "title": "‘I prefer to lose than be dishonest’: De Zerbi claims Spurs will not play-act for penalties",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/22/roberto-de-zerbi-spurs-not-play-act-penalties",
-      "date": "2026-12-22T22:30:15Z",
-      "league": "all"
-    },
-    {
-      "title": "Jake Fraser-McGurk smashes BBL record with 32-ball century as Renegades beat Sixers",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/23/jake-fraser-mcgurk-bbl-record-century-32-balls-melbourne-renegades-sydney-sixers",
-      "date": "2026-12-22T21:46:44Z",
-      "league": "all"
-    },
-    {
-      "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-22T21:29:19Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Sunderland want Amad return - Wednesday's gossip",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-22T21:18:22Z",
-      "league": "soccer"
-    },
-    {
-      "title": "England assistant Anthony Barry in talks to become Ipswich manager",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
-      "date": "2026-12-22T20:58:10Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Ireland's Sharpe appeals for return of stolen medals",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cycling/articles/c60rr8pp7dj2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-22T20:42:34Z",
-      "league": "all"
-    },
-    {
-      "title": "Ipswich close to appointing England assistant Barry",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-22T20:19:51Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Man Utd consider move for England striker Toney",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-22T19:46:42Z",
-      "league": "all"
-    },
-    {
-      "title": "Kerr to rejoin Chelsea - just six months after leaving",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-22T19:28:20Z",
-      "league": "all"
-    },
-    {
-      "title": "Miles better? The running data that could help Premier League teams go the distance",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-      "date": "2026-12-22T19:00:11Z",
-      "league": "soccer"
     }
   ]
 }
