@@ -1,13 +1,19 @@
 {
-  "updated_at": "2026-12-23T22:50:59+00:00",
+  "updated_at": "2026-12-24T05:55:30+00:00",
   "source": "https://data.sec.gov/submissions/",
   "companies": {
     "AAPL": {
       "cik": 320193,
       "name": "Apple Inc.",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
+        {
+          "form": "4",
+          "filed": "2026-12-23",
+          "description": "FORM 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049485/xslF345X06/form4.xml"
+        },
         {
           "form": "4",
           "filed": "2026-12-17",
@@ -163,12 +169,6 @@
           "filed": "2026-09-29",
           "description": "FORM 4",
           "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126038027/xslF345X06/form4.xml"
-        },
-        {
-          "form": "4",
-          "filed": "2026-09-29",
-          "description": "FORM 4",
-          "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126038026/xslF345X06/form4.xml"
         },
         {
           "form": "8-K/A",
@@ -386,7 +386,7 @@
       "cik": 1045810,
       "name": "NVIDIA CORP",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "4",
@@ -808,7 +808,7 @@
       "cik": 789019,
       "name": "MICROSOFT CORP",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "4",
@@ -1188,7 +1188,7 @@
       "cik": 1318605,
       "name": "Tesla, Inc.",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "4",
@@ -1580,7 +1580,7 @@
       "cik": 1018724,
       "name": "AMAZON COM INC",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "8-K",
@@ -1978,7 +1978,7 @@
       "cik": 1652044,
       "name": "Alphabet Inc.",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "4",
@@ -2376,8 +2376,14 @@
       "cik": 1326801,
       "name": "Meta Platforms, Inc.",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
+        {
+          "form": "4",
+          "filed": "2026-12-23",
+          "description": "FORM 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/xslF345X06/ownership.xml"
+        },
         {
           "form": "4",
           "filed": "2026-12-16",
@@ -2541,12 +2547,6 @@
           "url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326016962/xslF345X06/ownership.xml"
         },
         {
-          "form": "4",
-          "filed": "2026-11-04",
-          "description": "4",
-          "url": "https://www.sec.gov/Archives/edgar/data/1326801/000116007726000013/xslF345X06/form4-11042026_091132.xml"
-        },
-        {
           "form": "8-K",
           "filed": "2026-10-29",
           "description": "8-K",
@@ -2684,7 +2684,7 @@
       "cik": 19617,
       "name": "JPMORGAN CHASE & CO",
       "exchange": "NYSE",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "8-K",
@@ -2986,7 +2986,7 @@
       "cik": 2488,
       "name": "ADVANCED MICRO DEVICES INC",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "4",
@@ -3414,7 +3414,7 @@
       "cik": 1652044,
       "name": "Alphabet Inc.",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "4",
@@ -3812,7 +3812,7 @@
       "cik": 1065280,
       "name": "NETFLIX INC",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "4",
@@ -4156,7 +4156,7 @@
       "cik": 909832,
       "name": "COSTCO WHOLESALE CORP /NEW",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "4",
@@ -4566,7 +4566,7 @@
       "cik": 104169,
       "name": "Walmart Inc.",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "4",
@@ -4958,7 +4958,7 @@
       "cik": 1744489,
       "name": "Walt Disney Co",
       "exchange": "NYSE",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "4",
@@ -5350,7 +5350,7 @@
       "cik": 70858,
       "name": "BANK OF AMERICA CORP /DE/",
       "exchange": "NYSE",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "4",
@@ -5634,7 +5634,7 @@
       "cik": 1321655,
       "name": "Palantir Technologies Inc.",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "4",
@@ -6044,7 +6044,7 @@
       "cik": 50863,
       "name": "INTEL CORP",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "13F-HR",
@@ -6496,7 +6496,7 @@
       "cik": 1341439,
       "name": "ORACLE CORP",
       "exchange": "NYSE",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "10-Q",
@@ -6906,7 +6906,7 @@
       "cik": 1108524,
       "name": "Salesforce, Inc.",
       "exchange": "NYSE",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
         {
           "form": "4",
@@ -7250,8 +7250,32 @@
       "cik": 1730168,
       "name": "Broadcom Inc.",
       "exchange": "NASDAQ",
-      "updated_at": "2026-12-23T22:50:59+00:00",
+      "updated_at": "2026-12-24T05:55:30+00:00",
       "filings": [
+        {
+          "form": "4",
+          "filed": "2026-12-23",
+          "description": "FORM 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000104/xslF345X06/wk-form4_1798070586.xml"
+        },
+        {
+          "form": "4",
+          "filed": "2026-12-23",
+          "description": "FORM 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/xslF345X06/wk-form4_1798068837.xml"
+        },
+        {
+          "form": "4",
+          "filed": "2026-12-23",
+          "description": "FORM 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000160842526000004/xslF345X06/wk-form4_1798068457.xml"
+        },
+        {
+          "form": "4",
+          "filed": "2026-12-23",
+          "description": "FORM 4",
+          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000100/xslF345X06/wk-form4_1798068148.xml"
+        },
         {
           "form": "4",
           "filed": "2026-12-17",
@@ -7431,30 +7455,6 @@
           "filed": "2026-04-22",
           "description": "FORM 4",
           "url": "https://www.sec.gov/Archives/edgar/data/1730168/000135956126000002/xslF345X06/wk-form4_1776891400.xml"
-        },
-        {
-          "form": "4",
-          "filed": "2026-04-22",
-          "description": "FORM 4",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000169261526000002/xslF345X06/wk-form4_1776891263.xml"
-        },
-        {
-          "form": "4",
-          "filed": "2026-04-22",
-          "description": "FORM 4",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000121835826000002/xslF345X06/wk-form4_1776891128.xml"
-        },
-        {
-          "form": "4",
-          "filed": "2026-04-22",
-          "description": "FORM 4",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000041/xslF345X06/wk-form4_1776890926.xml"
-        },
-        {
-          "form": "4",
-          "filed": "2026-04-22",
-          "description": "4",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000119312526170554/xslF345X06/ownership.xml"
         },
         {
           "form": "8-K",
