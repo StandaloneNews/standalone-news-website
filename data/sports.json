@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T19:57:12Z",
+  "updated_at": "2026-12-25T23:39:51Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 10,
+  "sources_ok": 12,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -63,12 +63,12 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 0
+      "events": 1
     },
     {
       "id": "ucl",
       "name": "UEFA Champions League",
-      "events": 0
+      "events": 1
     },
     {
       "id": "brasileirao",
@@ -990,38 +990,38 @@
       "source": "MMA Fighting event schedule"
     },
     {
-      "id": "sportsdb-2475600",
+      "id": "sportsdb-2475601",
       "league": "nfl",
-      "name": "Denver Broncos vs Buffalo Bills",
-      "date": "2026-12-25T21:30:00Z",
+      "name": "Seattle Seahawks vs Los Angeles Rams",
+      "date": "2026-12-26T01:15:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Denver Broncos",
+          "name": "Seattle Seahawks",
           "score": ""
         },
         {
-          "name": "Buffalo Bills",
+          "name": "Los Angeles Rams",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2602089",
+      "id": "sportsdb-2602090",
       "league": "nba",
-      "name": "Los Angeles Lakers vs Philadelphia 76ers",
-      "date": "2026-12-25T22:00:00Z",
+      "name": "Minnesota Timberwolves vs Oklahoma City Thunder",
+      "date": "2026-12-26T01:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Los Angeles Lakers",
+          "name": "Minnesota Timberwolves",
           "score": ""
         },
         {
-          "name": "Philadelphia 76ers",
+          "name": "Oklahoma City Thunder",
           "score": ""
         }
       ],
@@ -1140,21 +1140,87 @@
         }
       ],
       "url": ""
+    },
+    {
+      "id": "sportsdb-2489592",
+      "league": "ligue1",
+      "name": "Brest vs Marseille",
+      "date": "2027-01-02T16:00:00Z",
+      "state": "upcoming",
+      "status": "NS",
+      "participants": [
+        {
+          "name": "Brest",
+          "score": ""
+        },
+        {
+          "name": "Marseille",
+          "score": ""
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "sportsdb-2594601",
+      "league": "ucl",
+      "name": "Bodø/Glimt vs Atlético Madrid",
+      "date": "2027-01-19T17:45:00Z",
+      "state": "upcoming",
+      "status": "NS",
+      "participants": [
+        {
+          "name": "Bodø/Glimt",
+          "score": ""
+        },
+        {
+          "name": "Atlético Madrid",
+          "score": ""
+        }
+      ],
+      "url": ""
     }
   ],
   "stories": [
+    {
+      "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
+      "date": "2026-12-25T23:22:27Z",
+      "league": "all"
+    },
+    {
+      "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+      "date": "2026-12-25T22:30:05Z",
+      "league": "all"
+    },
+    {
+      "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "date": "2026-12-25T22:30:04Z",
+      "league": "all"
+    },
+    {
+      "title": "Swift’s second-half double lifts Bears past Packers to clinch playoff berth",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
+      "date": "2026-12-25T21:34:43Z",
+      "league": "all"
+    },
+    {
+      "title": "Wembanyama scores 41 as Spurs edge Knicks while Celtics rout Heat on Christmas Day",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
+      "date": "2026-12-25T20:12:19Z",
+      "league": "all"
+    },
     {
       "title": "The real vs the phoney: in a frightening year, sport mattered more than ever | Barney Ronay",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever",
       "date": "2026-12-25T17:00:01Z",
-      "league": "all"
-    },
-    {
-      "title": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
-      "date": "2026-12-25T17:00:00Z",
       "league": "all"
     },
     {
@@ -1214,13 +1280,6 @@
       "league": "all"
     },
     {
-      "title": "NFL playoff race: Rams put their season on the line in Seattle on Christmas Day",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-playoff-race-rams-seahawks-broncos-chiefs-dolphins",
-      "date": "2026-12-25T10:45:50Z",
-      "league": "all"
-    },
-    {
       "title": "Asa Tribe to miss rest of England’s Test series in South Africa after eye surgery",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2026/dec/25/asa-tribe-out-england-test-series-in-south-africa-eye-surgery",
@@ -1257,10 +1316,10 @@
     },
     {
       "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
       "date": "2026-12-25T08:00:49Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
@@ -1368,13 +1427,6 @@
       "league": "all"
     },
     {
-      "title": "Moeen Ali and Alex Hales lose appeals over ECB block on Afghanistan T20 league",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/24/moeen-ali-and-alex-hales-lose-appeals-over-ecb-block-on-afghanistan-t20-league",
-      "date": "2026-12-24T15:37:11Z",
-      "league": "all"
-    },
-    {
       "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
@@ -1442,20 +1494,6 @@
       "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/24/ipswich-anthony-barry-end-interest-resume-search-new-manager",
       "date": "2026-12-24T11:51:43Z",
-      "league": "soccer"
-    },
-    {
-      "title": "'In the dark ages' - or is rugby finally letting stars shine?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T11:18:37Z",
-      "league": "all"
-    },
-    {
-      "title": "'Right place for me' - winger Gassama extends Rangers stay",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T10:04:16Z",
       "league": "soccer"
     }
   ]
