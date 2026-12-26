@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T23:39:51Z",
+  "updated_at": "2026-12-26T03:26:57Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 12,
+  "sources_ok": 11,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -68,7 +68,7 @@
     {
       "id": "ucl",
       "name": "UEFA Champions League",
-      "events": 1
+      "events": 0
     },
     {
       "id": "brasileirao",
@@ -990,38 +990,38 @@
       "source": "MMA Fighting event schedule"
     },
     {
-      "id": "sportsdb-2475601",
+      "id": "sportsdb-2475611",
       "league": "nfl",
-      "name": "Seattle Seahawks vs Los Angeles Rams",
-      "date": "2026-12-26T01:15:00Z",
+      "name": "Indianapolis Colts vs Cincinnati Bengals",
+      "date": "2026-12-26T21:30:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Seattle Seahawks",
+          "name": "Indianapolis Colts",
           "score": ""
         },
         {
-          "name": "Los Angeles Rams",
+          "name": "Cincinnati Bengals",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2602090",
+      "id": "sportsdb-2602091",
       "league": "nba",
-      "name": "Minnesota Timberwolves vs Oklahoma City Thunder",
-      "date": "2026-12-26T01:00:00Z",
+      "name": "Golden State Warriors vs Denver Nuggets",
+      "date": "2026-12-26T03:30:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Minnesota Timberwolves",
+          "name": "Golden State Warriors",
           "score": ""
         },
         {
-          "name": "Oklahoma City Thunder",
+          "name": "Denver Nuggets",
           "score": ""
         }
       ],
@@ -1159,25 +1159,6 @@
         }
       ],
       "url": ""
-    },
-    {
-      "id": "sportsdb-2594601",
-      "league": "ucl",
-      "name": "Bodø/Glimt vs Atlético Madrid",
-      "date": "2027-01-19T17:45:00Z",
-      "state": "upcoming",
-      "status": "NS",
-      "participants": [
-        {
-          "name": "Bodø/Glimt",
-          "score": ""
-        },
-        {
-          "name": "Atlético Madrid",
-          "score": ""
-        }
-      ],
-      "url": ""
     }
   ],
   "stories": [
@@ -1185,7 +1166,7 @@
       "title": "Australia v New Zealand: third men’s cricket Test, day one – live",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/live/2026/dec/26/australia-v-new-zealand-third-test-boxing-day-one-cricket-mcg-live-updates",
-      "date": "2026-12-25T23:22:27Z",
+      "date": "2026-12-26T03:09:05Z",
       "league": "all"
     },
     {
@@ -1203,14 +1184,14 @@
       "league": "all"
     },
     {
-      "title": "Swift’s second-half double lifts Bears past Packers to clinch playoff berth",
+      "title": "NFL Christmas round-up: Allen’s late TD pass lifts Bills past Broncos as Bears clinch playoff berth",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
       "date": "2026-12-25T21:34:43Z",
       "league": "all"
     },
     {
-      "title": "Wembanyama scores 41 as Spurs edge Knicks while Celtics rout Heat on Christmas Day",
+      "title": "Wembanyama scores 41 as Spurs edge Knicks and LeBron beats Lakers on LA return",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
       "date": "2026-12-25T20:12:19Z",
