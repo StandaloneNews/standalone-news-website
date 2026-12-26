@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T10:27:10Z",
+  "updated_at": "2026-12-26T16:33:16Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 10,
+  "sources_ok": 11,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -88,7 +88,7 @@
     {
       "id": "j1",
       "name": "Japanese J1 League",
-      "events": 0
+      "events": 1
     },
     {
       "id": "aleague",
@@ -1066,19 +1066,19 @@
       "url": ""
     },
     {
-      "id": "sportsdb-2494168",
+      "id": "sportsdb-2494167",
       "league": "epl",
-      "name": "Aston Villa vs Leeds United",
-      "date": "2026-12-26T12:30:00Z",
+      "name": "Hull City vs Liverpool",
+      "date": "2026-12-26T17:30:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Aston Villa",
+          "name": "Hull City",
           "score": ""
         },
         {
-          "name": "Leeds United",
+          "name": "Liverpool",
           "score": ""
         }
       ],
@@ -1140,14 +1140,139 @@
         }
       ],
       "url": ""
+    },
+    {
+      "id": "sportsdb-2492974",
+      "league": "j1",
+      "name": "Kawasaki Frontale vs Kashiwa Reysol",
+      "date": "2026-12-19T07:00:00Z",
+      "state": "final",
+      "status": "FT",
+      "participants": [
+        {
+          "name": "Kawasaki Frontale",
+          "score": "4",
+          "winner": true
+        },
+        {
+          "name": "Kashiwa Reysol",
+          "score": "0"
+        }
+      ],
+      "url": ""
     }
   ],
   "stories": [
     {
-      "title": "Boxing Day buildup, Roberto Fernández hints at Premier League move – matchday live",
+      "title": "Tottenham v Bournemouth, Everton v Sunderland and more: Boxing Day football – live",
       "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
-      "date": "2026-12-26T10:15:35Z",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/tottenham-bournemouth-everton-sunderland-fulham-brighton-ipswich-brentford-boxing-day-football-live",
+      "date": "2026-12-26T16:31:46Z",
+      "league": "all"
+    },
+    {
+      "title": "Hull City v Liverpool: Premier League – live",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+      "date": "2026-12-26T16:30:47Z",
+      "league": "all"
+    },
+    {
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T16:28:27Z",
+      "league": "all"
+    },
+    {
+      "title": "Bavuma battles before England dismiss South Africa for 247",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T16:04:16Z",
+      "league": "all"
+    },
+    {
+      "title": "Lulamba becomes joint-youngest King George winner",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T15:59:30Z",
+      "league": "all"
+    },
+    {
+      "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T15:56:53Z",
+      "league": "all"
+    },
+    {
+      "title": "England seize upper hand against South Africa in second Test despite Bavuma defiance",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/26/england-seize-upper-hand-against-south-africa-in-second-test-despite-bavuma-defiance",
+      "date": "2026-12-26T15:53:43Z",
+      "league": "all"
+    },
+    {
+      "title": "England captain Root returns after injury scare",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T15:45:38Z",
+      "league": "all"
+    },
+    {
+      "title": "Lulamba wins King George VI Chase at Kempton: Boxing Day horse racing – live",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/26/king-george-vi-chase-kempton-boxing-day-horse-racing-live",
+      "date": "2026-12-26T15:43:22Z",
+      "league": "all"
+    },
+    {
+      "title": "Manchester United’s tussle with Forest a ‘must-win’, says Pochettino",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/26/manchester-united-forest-must-win-pochettino-premier-league",
+      "date": "2026-12-26T15:14:46Z",
+      "league": "all"
+    },
+    {
+      "title": "Championship roundup: Brereton Díaz’s Sheffield United winner jolts Middlesbrough",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham",
+      "date": "2026-12-26T15:12:56Z",
+      "league": "all"
+    },
+    {
+      "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+      "date": "2026-12-26T14:49:08Z",
+      "league": "all"
+    },
+    {
+      "title": "Chohan taken to hospital after collision with team-mate",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T13:12:51Z",
+      "league": "all"
+    },
+    {
+      "title": "Bristol City hold talks with Oxford boss Ramsey",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T13:00:15Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T12:17:02Z",
+      "league": "all"
+    },
+    {
+      "title": "South African sprinter Munyai dies aged 28",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/athletics/articles/cq988lg4rx1lo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T11:13:24Z",
       "league": "all"
     },
     {
@@ -1155,13 +1280,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-26T10:13:49Z",
-      "league": "all"
-    },
-    {
-      "title": "South Africa v England: second men’s cricket Test, day one – live",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/26/south-africa-v-england-second-mens-cricket-test-day-one-live",
-      "date": "2026-12-26T10:11:54Z",
       "league": "all"
     },
     {
@@ -1204,13 +1322,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-26T07:54:39Z",
-      "league": "all"
-    },
-    {
-      "title": "Australia stumble before rain halts New Zealand momentum in Boxing Day Test",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/26/australia-new-zealand-third-test-boxing-day-one-report",
-      "date": "2026-12-26T06:27:54Z",
       "league": "all"
     },
     {
@@ -1264,23 +1375,16 @@
     },
     {
       "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
       "date": "2026-12-25T22:30:04Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "NFL Christmas roundup: Allen lifts Bills past Denver as Bears clinch playoff spot and Seahawks top Rams",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2026/dec/25/nfl-christmas-day-games-2026-scores-results-roundup",
       "date": "2026-12-25T21:34:43Z",
-      "league": "all"
-    },
-    {
-      "title": "NBA Christmas 2026: Wembanyama pours in 41 as Spurs, Celtics, Sixers, Thunder and Nuggets win",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/25/nba-christmas-day-games-2026-scores-results-roundup",
-      "date": "2026-12-25T20:12:19Z",
       "league": "all"
     },
     {
@@ -1313,10 +1417,10 @@
     },
     {
       "title": "66 goals in 10 games - the most remarkable day in English football history?",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-25T12:02:24Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
@@ -1340,20 +1444,6 @@
       "league": "soccer"
     },
     {
-      "title": "Lowly trainer aims for fairytale Christmas gift with Kingofthefrontier at Aintree",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/25/lowly-trainer-john-dawson-fairytale-christmas-gift-kingofthefrontier-aintree-horse-racing",
-      "date": "2026-12-25T11:00:50Z",
-      "league": "all"
-    },
-    {
-      "title": "Tribe out of tour after Christmas Eve eye surgery",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-25T09:43:10Z",
-      "league": "all"
-    },
-    {
       "title": "The 26 best sports photos of 2026 - and the stories behind them",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
@@ -1368,31 +1458,10 @@
       "league": "all"
     },
     {
-      "title": "What is it like to play sport on Christmas Day?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-25T08:13:50Z",
-      "league": "all"
-    },
-    {
-      "title": "Aaron Ramsey is Bristol City’s top target after impressive start to managerial career",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/25/aaron-ramsey-bristol-city-top-target-manager-oxford",
-      "date": "2026-12-25T08:00:49Z",
-      "league": "soccer"
-    },
-    {
       "title": "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
       "date": "2026-12-25T08:00:48Z",
-      "league": "all"
-    },
-    {
-      "title": "Paul knocked out before farcical KSI confrontation",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T23:52:31Z",
       "league": "all"
     },
     {
@@ -1404,59 +1473,10 @@
     },
     {
       "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-24T23:02:45Z",
-      "league": "all"
-    },
-    {
-      "title": "Premier League: 10 things to look out for this weekend",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
-      "date": "2026-12-24T20:00:32Z",
-      "league": "all"
-    },
-    {
-      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T18:59:18Z",
-      "league": "all"
-    },
-    {
-      "title": "Draper will not make injury comeback in Australia",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T18:41:07Z",
-      "league": "all"
-    },
-    {
-      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T16:25:39Z",
       "league": "soccer"
-    },
-    {
-      "title": "Is Barrett the biggest signing in Prem history?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T15:50:15Z",
-      "league": "all"
-    },
-    {
-      "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T15:38:55Z",
-      "league": "all"
-    },
-    {
-      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T13:56:24Z",
-      "league": "all"
     }
   ]
 }
