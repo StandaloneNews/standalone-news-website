@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-28T20:55:28Z",
+  "updated_at": "2026-12-29T03:18:52Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 10,
+  "sources_ok": 12,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -63,12 +63,12 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 0
+      "events": 1
     },
     {
       "id": "ucl",
       "name": "UEFA Champions League",
-      "events": 0
+      "events": 1
     },
     {
       "id": "brasileirao",
@@ -990,76 +990,76 @@
       "source": "MMA Fighting event schedule"
     },
     {
-      "id": "sportsdb-2475609",
+      "id": "sportsdb-2475614",
       "league": "nfl",
-      "name": "Detroit Lions vs New York Giants",
-      "date": "2026-12-29T01:15:00Z",
+      "name": "Cincinnati Bengals vs Baltimore Ravens",
+      "date": "2027-01-01T01:15:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Detroit Lions",
+          "name": "Cincinnati Bengals",
           "score": ""
         },
         {
-          "name": "New York Giants",
+          "name": "Baltimore Ravens",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2602112",
+      "id": "sportsdb-2602115",
       "league": "nba",
-      "name": "Toronto Raptors vs New Orleans Pelicans",
-      "date": "2026-12-29T00:30:00Z",
+      "name": "Denver Nuggets vs Minnesota Timberwolves",
+      "date": "2026-12-29T03:30:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Toronto Raptors",
+          "name": "Denver Nuggets",
           "score": ""
         },
         {
-          "name": "New Orleans Pelicans",
+          "name": "Minnesota Timberwolves",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2592103",
+      "id": "sportsdb-2592109",
       "league": "nhl",
-      "name": "Buffalo Sabres vs Detroit Red Wings",
-      "date": "2026-12-29T00:00:00Z",
+      "name": "Tampa Bay Lightning vs Nashville Predators",
+      "date": "2026-12-30T00:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Buffalo Sabres",
+          "name": "Tampa Bay Lightning",
           "score": ""
         },
         {
-          "name": "Detroit Red Wings",
+          "name": "Nashville Predators",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2653258",
+      "id": "sportsdb-2653259",
       "league": "ncaaf",
-      "name": "Arizona vs Duke",
-      "date": "2026-12-28T22:00:00Z",
+      "name": "South Carolina vs East Carolina",
+      "date": "2026-12-29T19:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Arizona",
+          "name": "South Carolina",
           "score": ""
         },
         {
-          "name": "Duke",
+          "name": "East Carolina",
           "score": ""
         }
       ],
@@ -1140,21 +1140,87 @@
         }
       ],
       "url": ""
+    },
+    {
+      "id": "sportsdb-2489592",
+      "league": "ligue1",
+      "name": "Brest vs Marseille",
+      "date": "2027-01-02T16:00:00Z",
+      "state": "upcoming",
+      "status": "NS",
+      "participants": [
+        {
+          "name": "Brest",
+          "score": ""
+        },
+        {
+          "name": "Marseille",
+          "score": ""
+        }
+      ],
+      "url": ""
+    },
+    {
+      "id": "sportsdb-2594601",
+      "league": "ucl",
+      "name": "Bodø/Glimt vs Atlético Madrid",
+      "date": "2027-01-19T17:45:00Z",
+      "state": "upcoming",
+      "status": "NS",
+      "participants": [
+        {
+          "name": "Bodø/Glimt",
+          "score": ""
+        },
+        {
+          "name": "Atlético Madrid",
+          "score": ""
+        }
+      ],
+      "url": ""
     }
   ],
   "stories": [
     {
-      "title": "Monday Night Club",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T21:00:00Z",
+      "title": "Australia v New Zealand: third men’s Test, day four – live",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
+      "date": "2026-12-29T03:04:50Z",
       "league": "all"
     },
     {
-      "title": "Anderson through but Self's dream run ends",
+      "title": "Gurney fights back to stun second seed Van Veen while Humphries sails through",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
+      "date": "2026-12-28T23:34:11Z",
+      "league": "all"
+    },
+    {
+      "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league",
+      "date": "2026-12-28T23:18:38Z",
+      "league": "all"
+    },
+    {
+      "title": "Second seed Van Veen out after superb Gurney comeback",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T20:43:26Z",
+      "date": "2026-12-28T23:10:35Z",
+      "league": "all"
+    },
+    {
+      "title": "Football Daily",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T21:55:00Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
+      "date": "2026-12-28T21:00:29Z",
       "league": "all"
     },
     {
@@ -1200,6 +1266,13 @@
       "league": "all"
     },
     {
+      "title": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
+      "date": "2026-12-28T18:05:30Z",
+      "league": "all"
+    },
+    {
       "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
@@ -1208,23 +1281,16 @@
     },
     {
       "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
       "date": "2026-12-28T17:54:04Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-28T17:40:29Z",
-      "league": "all"
-    },
-    {
-      "title": "Dream run ends for debutant Self while Anderson progresses in world championship",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
-      "date": "2026-12-28T17:40:01Z",
       "league": "all"
     },
     {
@@ -1256,13 +1322,6 @@
       "league": "soccer"
     },
     {
-      "title": "Bedingham’s brilliant 182 leaves England facing record run chase to beat South Africa",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
-      "date": "2026-12-28T16:10:04Z",
-      "league": "all"
-    },
-    {
       "title": "Brilliant Bedingham leaves England needing history",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
@@ -1291,11 +1350,18 @@
       "league": "all"
     },
     {
+      "title": "Final Demand tears up the script in Savills Chase",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6700qp8rw1po?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T15:37:18Z",
+      "league": "all"
+    },
+    {
       "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
       "date": "2026-12-28T15:32:15Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Fishery Lane claims shock 33-1 Welsh Grand National win",
@@ -1361,13 +1427,6 @@
       "league": "all"
     },
     {
-      "title": "Rashford raising United from the depths would be a fine redemption arc",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/28/marcus-rashford-manchester-united-redemption-arc",
-      "date": "2026-12-28T12:00:20Z",
-      "league": "all"
-    },
-    {
       "title": "The athlete who made history 11 seconds too late",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss",
@@ -1390,17 +1449,17 @@
     },
     {
       "title": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
       "date": "2026-12-28T10:00:19Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Women’s transfer window January 2027: all deals from world’s top six leagues",
-      "source": "The Guardian Football",
+      "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
       "date": "2026-12-28T10:00:16Z",
-      "league": "soccer"
+      "league": "all"
     },
     {
       "title": "The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale",
@@ -1436,27 +1495,6 @@
       "url": "https://www.theguardian.com/sport/2026/dec/28/australia-new-zealand-third-test-boxing-day-three-report",
       "date": "2026-12-28T07:19:28Z",
       "league": "all"
-    },
-    {
-      "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T07:15:18Z",
-      "league": "all"
-    },
-    {
-      "title": "Who am I? Plus today's other quizzes",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjg44z9q4qw5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T06:38:24Z",
-      "league": "soccer"
-    },
-    {
-      "title": "'Totally obsessed' Fabregas tipped for top as coach",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T06:16:24Z",
-      "league": "soccer"
     }
   ]
 }
