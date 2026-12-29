@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T03:18:52Z",
+  "updated_at": "2026-12-29T11:21:31Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 12,
+  "sources_ok": 10,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -63,12 +63,12 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 1
+      "events": 0
     },
     {
       "id": "ucl",
       "name": "UEFA Champions League",
-      "events": 1
+      "events": 0
     },
     {
       "id": "brasileirao",
@@ -1009,19 +1009,19 @@
       "url": ""
     },
     {
-      "id": "sportsdb-2602115",
+      "id": "sportsdb-2602116",
       "league": "nba",
-      "name": "Denver Nuggets vs Minnesota Timberwolves",
-      "date": "2026-12-29T03:30:00Z",
+      "name": "Indiana Pacers vs Los Angeles Clippers",
+      "date": "2026-12-30T00:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Denver Nuggets",
+          "name": "Indiana Pacers",
           "score": ""
         },
         {
-          "name": "Minnesota Timberwolves",
+          "name": "Los Angeles Clippers",
           "score": ""
         }
       ],
@@ -1140,52 +1140,126 @@
         }
       ],
       "url": ""
-    },
-    {
-      "id": "sportsdb-2489592",
-      "league": "ligue1",
-      "name": "Brest vs Marseille",
-      "date": "2027-01-02T16:00:00Z",
-      "state": "upcoming",
-      "status": "NS",
-      "participants": [
-        {
-          "name": "Brest",
-          "score": ""
-        },
-        {
-          "name": "Marseille",
-          "score": ""
-        }
-      ],
-      "url": ""
-    },
-    {
-      "id": "sportsdb-2594601",
-      "league": "ucl",
-      "name": "Bodø/Glimt vs Atlético Madrid",
-      "date": "2027-01-19T17:45:00Z",
-      "state": "upcoming",
-      "status": "NS",
-      "participants": [
-        {
-          "name": "Bodø/Glimt",
-          "score": ""
-        },
-        {
-          "name": "Atlético Madrid",
-          "score": ""
-        }
-      ],
-      "url": ""
     }
   ],
   "stories": [
     {
-      "title": "Australia v New Zealand: third men’s Test, day four – live",
+      "title": "South Africa set England target of 409 to win second men’s cricket Test, day four – live",
       "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
-      "date": "2026-12-29T03:04:50Z",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live",
+      "date": "2026-12-29T10:59:50Z",
+      "league": "all"
+    },
+    {
+      "title": "Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T10:34:07Z",
+      "league": "all"
+    },
+    {
+      "title": "World Rugby has taken its prize asset and butchered it. What could possibly go wrong?",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/29/world-rugby-butchered-rugby-world-cup-format-australia-2027",
+      "date": "2026-12-29T10:30:46Z",
+      "league": "all"
+    },
+    {
+      "title": "Konate on Liverpool exit and wanting to become best in the world",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vggeynkmn2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T10:11:39Z",
+      "league": "all"
+    },
+    {
+      "title": "David Squires on … football’s memorable moments and notable people from 2026",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/picture/2026/dec/29/david-squires-on-footballs-memorable-moments-and-notable-people-from-2026",
+      "date": "2026-12-29T10:00:45Z",
+      "league": "all"
+    },
+    {
+      "title": "Australian rules player Impey dies in boat accident",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T09:48:37Z",
+      "league": "all"
+    },
+    {
+      "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T08:59:30Z",
+      "league": "all"
+    },
+    {
+      "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T08:53:28Z",
+      "league": "all"
+    },
+    {
+      "title": "The potential striker signings that could save a club's season",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T08:21:46Z",
+      "league": "all"
+    },
+    {
+      "title": "Tom Jenkins’s best sport photographs of 2026",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/artanddesign/2026/dec/29/tom-jenkinss-best-sport-photographs-of-2026",
+      "date": "2026-12-29T08:00:43Z",
+      "league": "all"
+    },
+    {
+      "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca",
+      "date": "2026-12-29T08:00:43Z",
+      "league": "all"
+    },
+    {
+      "title": "The amateur goalkeepers with millions of online fans",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T07:32:00Z",
+      "league": "all"
+    },
+    {
+      "title": "Dogged Steve Smith helps Australia retain hope heading into final day of third NZ Test",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/29/australia-new-zealand-third-test-boxing-day-four-report",
+      "date": "2026-12-29T07:27:19Z",
+      "league": "all"
+    },
+    {
+      "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T06:53:11Z",
+      "league": "all"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T06:35:48Z",
+      "league": "all"
+    },
+    {
+      "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "date": "2026-12-29T05:53:47Z",
+      "league": "all"
+    },
+    {
+      "title": "The Welshman trying to improve world's second-worst team",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T04:45:25Z",
       "league": "all"
     },
     {
@@ -1217,7 +1291,7 @@
       "league": "soccer"
     },
     {
-      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’ | Sid Lowe",
+      "title": "Spain’s Luis de la Fuente: ‘I don’t believe in luck – that’s a word the mediocre use’",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/football/2026/dec/28/spain-head-coach-luis-de-la-fuente-football-interview",
       "date": "2026-12-28T21:00:29Z",
@@ -1259,20 +1333,6 @@
       "league": "all"
     },
     {
-      "title": "Stokesian Sonny shows he can handle the heat",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T19:06:37Z",
-      "league": "all"
-    },
-    {
-      "title": "Bullish Trescothick feels England can still do ‘something special’ against South Africa",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/28/marcus-trescothick-england-david-bedingham-south-africa-second-test-day-three-cricket",
-      "date": "2026-12-28T18:05:30Z",
-      "league": "all"
-    },
-    {
       "title": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
@@ -1295,38 +1355,17 @@
     },
     {
       "title": "Man Utd transfer stance could open door to Amad exit",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-28T17:25:57Z",
-      "league": "all"
-    },
-    {
-      "title": "Horner in the running to be Ferrari team boss",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T16:25:32Z",
-      "league": "all"
-    },
-    {
-      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T16:21:26Z",
-      "league": "all"
-    },
-    {
-      "title": "Tomasson will not 'throw away' Clement's Norwich work",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmrllky4k6k2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T16:11:30Z",
       "league": "soccer"
     },
     {
-      "title": "Brilliant Bedingham leaves England needing history",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T16:06:35Z",
-      "league": "all"
+      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T16:21:26Z",
+      "league": "soccer"
     },
     {
       "title": "Paul considering retirement after defeat by Doumbe",
@@ -1350,13 +1389,6 @@
       "league": "all"
     },
     {
-      "title": "Final Demand tears up the script in Savills Chase",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6700qp8rw1po?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T15:37:18Z",
-      "league": "all"
-    },
-    {
       "title": "Why does the Premier League season so far feel like a mess? | Jonathan Wilson",
       "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/28/why-does-the-premier-league-season-feel-like-a-mess",
@@ -1364,18 +1396,11 @@
       "league": "soccer"
     },
     {
-      "title": "Fishery Lane claims shock 33-1 Welsh Grand National win",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cwvggevn3k6eo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T15:31:23Z",
-      "league": "all"
-    },
-    {
-      "title": "Hibs hit with double stand closure over pyro displays",
-      "source": "BBC Sport",
+      "title": "Hibs hit with double stand closure over pyrotechnics displays",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-28T15:30:19Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
@@ -1399,6 +1424,13 @@
       "league": "all"
     },
     {
+      "title": "A point for Palace as Arsenal plod on, Rashford’s rocket lifts United | Football Weekly – video",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/video/2026/dec/28/a-point-for-palace-as-arsenal-plod-on-rashfords-rocket-lifts-united-football-weekly-video",
+      "date": "2026-12-28T13:25:00Z",
+      "league": "soccer"
+    },
+    {
       "title": "Bristol City given permission to hold talks with Ramsey",
       "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
@@ -1413,87 +1445,17 @@
       "league": "soccer"
     },
     {
-      "title": "Marlins mourn ‘heartbreaking loss’ after death of 19-year-old pitcher Pedro Montero",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/28/pedro-montero-marlins-pitcher-dies-mlb",
-      "date": "2026-12-28T12:02:57Z",
-      "league": "all"
-    },
-    {
       "title": "McNulty's Premier League half-term report: How have teams fared so far?",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-28T12:02:20Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "The athlete who made history 11 seconds too late",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-28T11:14:28Z",
-      "league": "all"
-    },
-    {
-      "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T10:48:42Z",
-      "league": "soccer"
-    },
-    {
-      "title": "The Hotspot | Community cathedrals: The transformative potential hiding in our towns and cities",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/28/stadiums-clean-renewable-energy-community-green-building-the-hotspot-newsletter",
-      "date": "2026-12-28T10:29:28Z",
-      "league": "all"
-    },
-    {
-      "title": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
-      "date": "2026-12-28T10:00:19Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Women’s transfer window January 2027: all deals from world’s top six leagues",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/womens-transfer-window-january-2027-all-deals-from-worlds-top-six-leagues",
-      "date": "2026-12-28T10:00:16Z",
-      "league": "all"
-    },
-    {
-      "title": "The Chiefs remain Kyle Shanahan and the 49ers’ dreaded white whale",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/28/kyle-shanahan-san-francisco-49ers-kansas-city-chiefs",
-      "date": "2026-12-28T09:13:33Z",
-      "league": "all"
-    },
-    {
-      "title": "England call up spinner Leach for third Test",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T09:00:58Z",
-      "league": "all"
-    },
-    {
-      "title": "'Player farming' and loyalty bonuses - inside football's loan market",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T08:46:22Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Goals of the year 2026: mazy dribbles, World Cup wonders and a 75-yard golazo",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
-      "date": "2026-12-28T08:00:14Z",
-      "league": "all"
-    },
-    {
-      "title": "Century-maker Tom Blundell puts New Zealand in driving seat as Australia wilt in heat",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/28/australia-new-zealand-third-test-boxing-day-three-report",
-      "date": "2026-12-28T07:19:28Z",
       "league": "all"
     }
   ]
