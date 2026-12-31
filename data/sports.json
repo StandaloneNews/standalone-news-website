@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T08:15:45Z",
+  "updated_at": "2026-12-31T16:32:17Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 12,
+  "sources_ok": 10,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -63,12 +63,12 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 1
+      "events": 0
     },
     {
       "id": "ucl",
       "name": "UEFA Champions League",
-      "events": 1
+      "events": 0
     },
     {
       "id": "brasileirao",
@@ -1153,47 +1153,170 @@
         }
       ],
       "url": ""
-    },
-    {
-      "id": "sportsdb-2489592",
-      "league": "ligue1",
-      "name": "Brest vs Marseille",
-      "date": "2027-01-02T16:00:00Z",
-      "state": "upcoming",
-      "status": "NS",
-      "participants": [
-        {
-          "name": "Brest",
-          "score": ""
-        },
-        {
-          "name": "Marseille",
-          "score": ""
-        }
-      ],
-      "url": ""
-    },
-    {
-      "id": "sportsdb-2594601",
-      "league": "ucl",
-      "name": "Bodø/Glimt vs Atlético Madrid",
-      "date": "2027-01-19T17:45:00Z",
-      "state": "upcoming",
-      "status": "NS",
-      "participants": [
-        {
-          "name": "Bodø/Glimt",
-          "score": ""
-        },
-        {
-          "name": "Atlético Madrid",
-          "score": ""
-        }
-      ],
-      "url": ""
     }
   ],
   "stories": [
+    {
+      "title": "Real Madrid agree to sign Gabriel on three-year deal",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T16:28:02Z",
+      "league": "all"
+    },
+    {
+      "title": "Aston Villa launch appeal against Tyrone Mings’s red card in Liverpool game",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
+      "date": "2026-12-31T16:00:00Z",
+      "league": "all"
+    },
+    {
+      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T15:32:45Z",
+      "league": "all"
+    },
+    {
+      "title": "EFL preview: New year, new beginnings?",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjn55xl17nl4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T15:05:56Z",
+      "league": "soccer"
+    },
+    {
+      "title": "‘I don’t feel any different’: Beau Greaves on becoming a female darts trailblazer",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/31/beau-greaves-on-becoming-female-darts-trailblazer",
+      "date": "2026-12-31T14:09:59Z",
+      "league": "all"
+    },
+    {
+      "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
+      "date": "2026-12-31T14:06:04Z",
+      "league": "all"
+    },
+    {
+      "title": "Farke signs new Leeds deal until 2029",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T13:59:50Z",
+      "league": "all"
+    },
+    {
+      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
+      "date": "2026-12-31T13:38:59Z",
+      "league": "all"
+    },
+    {
+      "title": "Mackay brought belief back to Blackburn",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T13:25:23Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
+      "date": "2026-12-31T13:13:57Z",
+      "league": "all"
+    },
+    {
+      "title": "'Make or break' - Championship transfer window preview",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T12:49:00Z",
+      "league": "all"
+    },
+    {
+      "title": "Liverpool merciless after Mings red and Arsenal end 2026 on top | Football Weekly Extra – video",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/video/2026/dec/31/liverpool-merciless-after-mings-red-and-arsenal-end-2026-on-top-football-weekly-extra-video",
+      "date": "2026-12-31T12:05:11Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Arsenal's Dowman signs first professional contract",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T12:01:21Z",
+      "league": "all"
+    },
+    {
+      "title": "Man Utd have clicked under Pochettino - Mainoo",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T12:00:37Z",
+      "league": "all"
+    },
+    {
+      "title": "Who makes our pundits' Lions women XV?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T11:55:47Z",
+      "league": "all"
+    },
+    {
+      "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
+      "date": "2026-12-31T11:38:47Z",
+      "league": "all"
+    },
+    {
+      "title": "English cricket warned to expect major finance hit after slump in Indian media rights",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
+      "date": "2026-12-31T11:31:55Z",
+      "league": "all"
+    },
+    {
+      "title": "January transfer window 2027: what every Women’s Super League club wants",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
+      "date": "2026-12-31T11:25:48Z",
+      "league": "all"
+    },
+    {
+      "title": "Dropped spinner Lyon in Australia plans for India",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T10:29:16Z",
+      "league": "all"
+    },
+    {
+      "title": "Maguire penalty award at Arsenal was incorrect - panel",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T10:02:13Z",
+      "league": "all"
+    },
+    {
+      "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+      "date": "2026-12-31T09:24:54Z",
+      "league": "all"
+    },
+    {
+      "title": "The best, worst and weirdest of American sports in 2026",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
+      "date": "2026-12-31T09:00:45Z",
+      "league": "all"
+    },
+    {
+      "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T09:00:18Z",
+      "league": "all"
+    },
     {
       "title": "Transfer sagas and wonder kids - young players to watch in 2027",
       "source": "BBC Football",
@@ -1203,17 +1326,17 @@
     },
     {
       "title": "Back of the net: can you identify these football moments from behind the goal? – quiz",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/31/back-of-the-net-can-you-identify-these-football-moments-from-behind-the-goal-quiz",
       "date": "2026-12-31T08:00:46Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-      "source": "BBC Football",
+      "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-31T07:56:20Z",
-      "league": "soccer"
+      "league": "all"
     },
     {
       "title": "January transfer window 2027: what every Premier League club wants",
@@ -1230,24 +1353,10 @@
       "league": "all"
     },
     {
-      "title": "Who am I? Plus today's other quizzes",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwn77gzr7g45o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T06:29:03Z",
-      "league": "all"
-    },
-    {
       "title": "Tribe could have lost some sight in right eye without Christmas operation",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-31T06:23:35Z",
-      "league": "all"
-    },
-    {
-      "title": "Cricketer Woakes among New Year Honours recipients",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/news/articles/c67998qeree2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T06:21:54Z",
       "league": "all"
     },
     {
@@ -1258,7 +1367,7 @@
       "league": "all"
     },
     {
-      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+      "title": "A sliding-doors moment - so will the real Liverpool now stand up?",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-31T00:58:09Z",
@@ -1273,17 +1382,17 @@
     },
     {
       "title": "Why Man Utd's January agenda hangs on Rashford's future",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-31T00:08:49Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
-      "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
-      "source": "BBC Sport",
+      "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-31T00:06:24Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
@@ -1301,16 +1410,9 @@
     },
     {
       "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-30T23:56:42Z",
-      "league": "all"
-    },
-    {
-      "title": "Man Utd starting to play like a Pochettino team - Hart",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c6m224nj3n0jo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T23:56:18Z",
       "league": "soccer"
     },
     {
@@ -1322,10 +1424,10 @@
     },
     {
       "title": "Rashford ‘always plays with joy’, Fernandes says after vital win for Manchester United",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/30/marcus-rashford-bruno-fernandes-mauricio-pochettino-manchester-united-sunderland",
       "date": "2026-12-30T23:54:39Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
@@ -1335,45 +1437,10 @@
       "league": "all"
     },
     {
-      "title": "Man Utd beat Sunderland for back-to-back wins",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pwqjvv?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T23:23:00Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T23:21:24Z",
-      "league": "soccer"
-    },
-    {
       "title": "Liverpool score five as they fight back to beat 10-man Villa",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-30T23:10:31Z",
-      "league": "all"
-    },
-    {
-      "title": "Cricket coach honoured after 30 years of service",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/news/articles/cjx2254y40yzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T22:54:13Z",
-      "league": "all"
-    },
-    {
-      "title": "Musetti beats Djokovic for £5.65m Six Kings win",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T22:49:42Z",
-      "league": "all"
-    },
-    {
-      "title": "Cycling coach, 20, recognised in New Year Honours",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/news/articles/cmd9929jkljjo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T22:45:32Z",
       "league": "all"
     },
     {
@@ -1402,111 +1469,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-30T22:31:28Z",
-      "league": "all"
-    },
-    {
-      "title": "Halfpenny, North, Pritchard and Ramsey made MBEs",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/articles/crgqq9nj7qxgo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T22:31:11Z",
-      "league": "all"
-    },
-    {
-      "title": "Swimmer Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T22:30:39Z",
-      "league": "all"
-    },
-    {
-      "title": "Nick Park, Sarah Storey and Lando Norris recognised in new year honours",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
-      "date": "2026-12-30T22:30:32Z",
-      "league": "all"
-    },
-    {
-      "title": "Scottish Premiership: Rangers ease to victory after Dundee keeper’s bizarre red card",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/30/scottish-premiership-rangers-dundee-camilo-duran-celtic-aberdeen-motherwell-hibernian-st-mirren",
-      "date": "2026-12-30T22:29:47Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T22:28:49Z",
-      "league": "all"
-    },
-    {
-      "title": "Brentford get back to winning ways after beating Coventry",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T22:28:43Z",
-      "league": "all"
-    },
-    {
-      "title": "Man Utd beat Sunderland to earn consecutive wins",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T22:28:36Z",
-      "league": "all"
-    },
-    {
-      "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report",
-      "date": "2026-12-30T22:25:11Z",
-      "league": "all"
-    },
-    {
-      "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report",
-      "date": "2026-12-30T22:23:23Z",
-      "league": "all"
-    },
-    {
-      "title": "Bournemouth end winless run to push Crystal Palace deeper into trouble",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/30/crystal-palace-bournemouth-premier-league-match-report",
-      "date": "2026-12-30T22:01:00Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
-      "date": "2026-12-30T21:58:37Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Packers’ Zaire Franklin avoids suspension, fined $18K for leg pull that injured Bears’ Monangai",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/30/packers-zaire-franklin-fine-kyle-monangai-leg-pull",
-      "date": "2026-12-30T21:58:12Z",
-      "league": "all"
-    },
-    {
-      "title": "Gibbs-White inspires Forest fightback before Burn’s reckless red for Newcastle",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/30/newcastle-united-nottingham-forest-premier-league-match-report",
-      "date": "2026-12-30T21:48:05Z",
-      "league": "all"
-    },
-    {
-      "title": "Tzolis seals comeback as scattergun Arsenal edge out battling Fulham",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/30/fulham-arsenal-premier-league-match-report",
-      "date": "2026-12-30T21:47:14Z",
-      "league": "all"
-    },
-    {
-      "title": "307 winners in 2026 - Loughnane breaks McCoy's record with day to spare",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cr788j5w7g2vo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T19:30:19Z",
       "league": "all"
     }
   ]
