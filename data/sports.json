@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T02:54:55Z",
+  "updated_at": "2027-01-01T10:27:21Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 11,
+  "sources_ok": 10,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -63,7 +63,7 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 1
+      "events": 0
     },
     {
       "id": "ucl",
@@ -1153,33 +1153,161 @@
         }
       ],
       "url": ""
-    },
-    {
-      "id": "sportsdb-2489592",
-      "league": "ligue1",
-      "name": "Brest vs Marseille",
-      "date": "2027-01-02T16:00:00Z",
-      "state": "upcoming",
-      "status": "NS",
-      "participants": [
-        {
-          "name": "Brest",
-          "score": ""
-        },
-        {
-          "name": "Marseille",
-          "score": ""
-        }
-      ],
-      "url": ""
     }
   ],
   "stories": [
     {
-      "title": "Niche sports are what the Olympics is all about – so please don’t cut them from the 2032 Games | Joe Hinchliffe",
+      "title": "Transfer window opens, JJ Gabriel ‘fulfilling dream’ by joining Real Madrid: football news – live",
+      "source": "The Guardian Football",
+      "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+      "date": "2027-01-01T10:18:40Z",
+      "league": "soccer"
+    },
+    {
+      "title": "Basketball coach faces lengthy ban after 'impending violence' threat",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/cm7006wplwjyo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T10:05:17Z",
+      "league": "all"
+    },
+    {
+      "title": "England face Ireland, France and Italy in World Cup warm-ups",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T10:00:07Z",
+      "league": "all"
+    },
+    {
+      "title": "Cheltenham left to count cost after sell-out New Year’s Day meeting abandoned",
       "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/commentisfree/2027/jan/01/please-dont-cut-niche-sports-from-the-olympics-2032-brisbane-games",
-      "date": "2027-01-01T00:07:01Z",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/cheltenham-horse-racing-abandonment",
+      "date": "2027-01-01T09:50:43Z",
+      "league": "all"
+    },
+    {
+      "title": "The surprise contenders in Europe's top leagues",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T09:50:10Z",
+      "league": "all"
+    },
+    {
+      "title": "Bengals beat Ravens in overtime to make play-offs",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T09:36:22Z",
+      "league": "all"
+    },
+    {
+      "title": "Davis joins Warriors as Green moves to Wizards in blockbuster deal",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T09:32:49Z",
+      "league": "all"
+    },
+    {
+      "title": "NFL playoff race: Bears and Lions set for winner-take-all NFC North clash",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/nfl-playoff-race-bears-lions-nfc-north",
+      "date": "2027-01-01T09:00:17Z",
+      "league": "all"
+    },
+    {
+      "title": "Biles comes back, Stephen A checks out and Taylor buys in: our bold sports predictions for 2027",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/bold-sports-predictions-2027",
+      "date": "2027-01-01T09:00:15Z",
+      "league": "all"
+    },
+    {
+      "title": "Will 2027 finally see a new name on the Rugby World Cup?",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdeen25j8wno?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T08:54:41Z",
+      "league": "all"
+    },
+    {
+      "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T08:50:27Z",
+      "league": "all"
+    },
+    {
+      "title": "The rising cost of running a marathon",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T08:45:41Z",
+      "league": "all"
+    },
+    {
+      "title": "The key player who never gets Wrexham headlines",
+      "source": "BBC Football",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqgmm8ljjz2xo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T08:25:39Z",
+      "league": "soccer"
+    },
+    {
+      "title": "BBC Thrive - your new home for fitness, nutrition and wellbeing content",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/articles/cmd77vznd8eeo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T08:00:33Z",
+      "league": "all"
+    },
+    {
+      "title": "World Blitz chess organisers admit mistake in 11-year-old Sivanandan’s groundbreaking final",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/womens-world-blitz-chess-organisers-admit-mistake-11-year-old-bodhana-sivanandan-groundbreaking-final",
+      "date": "2027-01-01T07:50:13Z",
+      "league": "all"
+    },
+    {
+      "title": "The 2027 watchlist: six top rugby union talents on track for breakthrough year",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/2027-watchlist-talents-breakthrough-year-rugby-union-james-pater-james-mcnabney-england-ireland",
+      "date": "2027-01-01T07:50:13Z",
+      "league": "all"
+    },
+    {
+      "title": "The adventure of an unlikely GB team before the padel boom",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/cm4ggd1pexdno?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T07:38:37Z",
+      "league": "all"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cxj00292zr82o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T07:24:19Z",
+      "league": "all"
+    },
+    {
+      "title": "From under 11s to the big time: Emma Raducanu and Arthur Fery’s reunion for Team GB at United Cup",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/from-under-11s-to-the-big-time-emma-raducanu-and-arthur-ferys-reunion-for-team-gb-at-united-cup",
+      "date": "2027-01-01T07:00:15Z",
+      "league": "all"
+    },
+    {
+      "title": "Joe Burrow’s Bengals clinch AFC North as Ravens suffer another late collapse",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble",
+      "date": "2027-01-01T04:57:47Z",
+      "league": "all"
+    },
+    {
+      "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+      "date": "2027-01-01T02:26:31Z",
+      "league": "all"
+    },
+    {
+      "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+      "date": "2027-01-01T02:11:14Z",
       "league": "all"
     },
     {
@@ -1216,13 +1344,6 @@
       "url": "https://www.theguardian.com/football/2027/jan/01/tony-popovic-named-head-coach-of-south-korean-club-after-socceroos-exit",
       "date": "2026-12-31T21:28:55Z",
       "league": "soccer"
-    },
-    {
-      "title": "'Ronnie O'Sullivan of racing' Loughnane caps record year with five-timer",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T21:02:04Z",
-      "league": "all"
     },
     {
       "title": "Everton bid £29m to trigger Roberto Fernández’s buyout clause at Espanyol",
@@ -1275,10 +1396,10 @@
     },
     {
       "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
       "date": "2026-12-31T17:43:10Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Football Daily",
@@ -1310,10 +1431,10 @@
     },
     {
       "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
       "date": "2026-12-31T16:00:00Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
@@ -1345,150 +1466,10 @@
     },
     {
       "title": "Farke signs new Leeds deal until 2029",
-      "source": "BBC Sport",
+      "source": "BBC Football",
       "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-31T13:59:50Z",
-      "league": "all"
-    },
-    {
-      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-      "date": "2026-12-31T13:38:59Z",
-      "league": "all"
-    },
-    {
-      "title": "Mackay brought belief back to Blackburn",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T13:25:23Z",
       "league": "soccer"
-    },
-    {
-      "title": "Max Dowman signs Arsenal contract to 2029 and aims to build on ‘crazy’ start",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/31/max-dowman-signs-arsenal-contract-2029-first-professional-deal",
-      "date": "2026-12-31T13:13:57Z",
-      "league": "all"
-    },
-    {
-      "title": "Championship transfer window - your club-by-club guide",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwr77rxdmkd0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T12:49:00Z",
-      "league": "all"
-    },
-    {
-      "title": "Arsenal's Dowman signs first professional contract",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T12:01:21Z",
-      "league": "all"
-    },
-    {
-      "title": "Man Utd have clicked under Pochettino - Mainoo",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T12:00:37Z",
-      "league": "all"
-    },
-    {
-      "title": "Who makes our pundits' Lions women XV?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T11:55:47Z",
-      "league": "all"
-    },
-    {
-      "title": "Retention and rotation the challenges for Marco Rose as Bournemouth end year on a high",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/31/marco-rose-bournemouth-premier-league-tactics",
-      "date": "2026-12-31T11:38:47Z",
-      "league": "all"
-    },
-    {
-      "title": "English cricket warned to expect major finance hit after slump in Indian media rights",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/31/cricket-finances-indian-media-rights-slump-ecb-icc",
-      "date": "2026-12-31T11:31:55Z",
-      "league": "all"
-    },
-    {
-      "title": "January transfer window 2027: what every Women’s Super League club wants",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/31/womens-super-league-january-transfer-window-chelsea-manchester-city-arsenal",
-      "date": "2026-12-31T11:25:48Z",
-      "league": "all"
-    },
-    {
-      "title": "Dropped spinner Lyon in Australia plans for India",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T10:29:16Z",
-      "league": "all"
-    },
-    {
-      "title": "Maguire penalty award at Arsenal was incorrect - panel",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T10:02:13Z",
-      "league": "all"
-    },
-    {
-      "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
-      "date": "2026-12-31T09:24:54Z",
-      "league": "soccer"
-    },
-    {
-      "title": "The best, worst and weirdest of American sports in 2026",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/31/best-worst-us-sports-media-2026-year-in-review-awards",
-      "date": "2026-12-31T09:00:45Z",
-      "league": "all"
-    },
-    {
-      "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T09:00:18Z",
-      "league": "all"
-    },
-    {
-      "title": "Transfer sagas and wonder kids - young players to watch in 2027",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T08:05:56Z",
-      "league": "all"
-    },
-    {
-      "title": "Back of the net: can you identify these football moments from behind the goal? – quiz",
-      "source": "The Guardian Football",
-      "url": "https://www.theguardian.com/football/2026/dec/31/back-of-the-net-can-you-identify-these-football-moments-from-behind-the-goal-quiz",
-      "date": "2026-12-31T08:00:46Z",
-      "league": "soccer"
-    },
-    {
-      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-      "source": "BBC Football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T07:56:20Z",
-      "league": "soccer"
-    },
-    {
-      "title": "January transfer window 2027: what every Premier League club wants",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/football/2026/dec/31/january-transfer-window-2027-what-every-premier-league-club-wants",
-      "date": "2026-12-31T07:00:46Z",
-      "league": "all"
-    },
-    {
-      "title": "Three memories of cricket in 2026: Robinson’s roll, Razaullah’s smile and relentless heat",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/99-94-cricket-blog/2026/dec/31/memories-cricket-2026-robinson-razaullah-relentess-heat",
-      "date": "2026-12-31T06:45:43Z",
-      "league": "all"
     }
   ]
 }
