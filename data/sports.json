@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T22:20:06Z",
+  "updated_at": "2027-01-01T02:54:55Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 10,
+  "sources_ok": 11,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -63,7 +63,7 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 0
+      "events": 1
     },
     {
       "id": "ucl",
@@ -1003,76 +1003,76 @@
       "source": "MMA Fighting event schedule"
     },
     {
-      "id": "sportsdb-2475614",
+      "id": "sportsdb-2475629",
       "league": "nfl",
-      "name": "Cincinnati Bengals vs Baltimore Ravens",
-      "date": "2027-01-01T01:15:00Z",
+      "name": "Jacksonville Jaguars vs Washington Commanders",
+      "date": "2027-01-02T21:30:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Cincinnati Bengals",
+          "name": "Jacksonville Jaguars",
           "score": ""
         },
         {
-          "name": "Baltimore Ravens",
+          "name": "Washington Commanders",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2602136",
+      "id": "sportsdb-2602140",
       "league": "nba",
-      "name": "Sacramento Kings vs Brooklyn Nets",
-      "date": "2026-12-31T23:00:00Z",
+      "name": "Washington Wizards vs San Antonio Spurs",
+      "date": "2027-01-01T22:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Sacramento Kings",
+          "name": "Washington Wizards",
           "score": ""
         },
         {
-          "name": "Brooklyn Nets",
+          "name": "San Antonio Spurs",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2592130",
+      "id": "sportsdb-2592133",
       "league": "nhl",
-      "name": "Utah Mammoth vs Colorado Avalanche",
-      "date": "2026-12-31T23:00:00Z",
+      "name": "Nashville Predators vs Florida Panthers",
+      "date": "2027-01-01T19:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Utah Mammoth",
+          "name": "Nashville Predators",
           "score": ""
         },
         {
-          "name": "Colorado Avalanche",
+          "name": "Florida Panthers",
           "score": ""
         }
       ],
       "url": ""
     },
     {
-      "id": "sportsdb-2649748",
+      "id": "sportsdb-2655014",
       "league": "ncaaf",
-      "name": "Missouri vs Baylor",
-      "date": "2027-01-01T00:30:00Z",
+      "name": "Notre Dame vs Iowa",
+      "date": "2027-01-01T17:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Missouri",
+          "name": "Notre Dame",
           "score": ""
         },
         {
-          "name": "Baylor",
+          "name": "Iowa",
           "score": ""
         }
       ],
@@ -1153,9 +1153,63 @@
         }
       ],
       "url": ""
+    },
+    {
+      "id": "sportsdb-2489592",
+      "league": "ligue1",
+      "name": "Brest vs Marseille",
+      "date": "2027-01-02T16:00:00Z",
+      "state": "upcoming",
+      "status": "NS",
+      "participants": [
+        {
+          "name": "Brest",
+          "score": ""
+        },
+        {
+          "name": "Marseille",
+          "score": ""
+        }
+      ],
+      "url": ""
     }
   ],
   "stories": [
+    {
+      "title": "Niche sports are what the Olympics is all about – so please don’t cut them from the 2032 Games | Joe Hinchliffe",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/commentisfree/2027/jan/01/please-dont-cut-niche-sports-from-the-olympics-2032-brisbane-games",
+      "date": "2027-01-01T00:07:01Z",
+      "league": "all"
+    },
+    {
+      "title": "27 for 2027: unmissable sporting events over the next 12 months",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/01/27-for-2027-unmissable-sporting-events-over-the-next-12-months",
+      "date": "2027-01-01T00:01:03Z",
+      "league": "all"
+    },
+    {
+      "title": "Premier League: 10 things to look out for this weekend",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
+      "date": "2027-01-01T00:00:05Z",
+      "league": "all"
+    },
+    {
+      "title": "Football transfer rumours: Manchester United to move for Quansah or Stones?",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2027/jan/01/football-transfer-rumours-manchester-united-jarrell-quansah-john-stones",
+      "date": "2027-01-01T00:00:05Z",
+      "league": "all"
+    },
+    {
+      "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/football/2026/dec/31/fleetwood-town-terminate-harrison-neals-contract-over-non-football-incident",
+      "date": "2026-12-31T22:14:30Z",
+      "league": "all"
+    },
     {
       "title": "Tony Popovic named head coach of South Korean club after Socceroos exit",
       "source": "The Guardian Football",
@@ -1284,10 +1338,10 @@
     },
     {
       "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
       "date": "2026-12-31T14:06:04Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "Farke signs new Leeds deal until 2029",
@@ -1367,13 +1421,6 @@
       "league": "all"
     },
     {
-      "title": "Swimmer Goodburn says MBE for brain cancer advocacy is 'bittersweet'",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/news/articles/c6lyyryl08zeo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T11:04:17Z",
-      "league": "all"
-    },
-    {
       "title": "Dropped spinner Lyon in Australia plans for India",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
@@ -1389,10 +1436,10 @@
     },
     {
       "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
-      "source": "The Guardian Sport",
+      "source": "The Guardian Football",
       "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
       "date": "2026-12-31T09:24:54Z",
-      "league": "all"
+      "league": "soccer"
     },
     {
       "title": "The best, worst and weirdest of American sports in 2026",
@@ -1410,10 +1457,10 @@
     },
     {
       "title": "Transfer sagas and wonder kids - young players to watch in 2027",
-      "source": "BBC Football",
+      "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-31T08:05:56Z",
-      "league": "soccer"
+      "league": "all"
     },
     {
       "title": "Back of the net: can you identify these football moments from behind the goal? – quiz",
@@ -1441,34 +1488,6 @@
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/99-94-cricket-blog/2026/dec/31/memories-cricket-2026-robinson-razaullah-relentess-heat",
       "date": "2026-12-31T06:45:43Z",
-      "league": "all"
-    },
-    {
-      "title": "Tribe could have lost some sight in right eye without Christmas operation",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T06:23:35Z",
-      "league": "all"
-    },
-    {
-      "title": "Nathan Lyon ‘in the plans’ to tour India as Australia coach pleads for Smith to play on",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2026/dec/31/australia-test-squad-india-tour-nathan-lyon-smith-mcdonald",
-      "date": "2026-12-31T04:37:39Z",
-      "league": "all"
-    },
-    {
-      "title": "Who has made Troy's Premier League team of the week?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T00:09:06Z",
-      "league": "all"
-    },
-    {
-      "title": "How Alisson and Nyoni inspired Liverpool's comeback win over Villa",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T23:59:26Z",
       "league": "all"
     }
   ]
