@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-02T00:44:24Z",
+  "updated_at": "2027-01-02T06:49:50Z",
   "source": "TheSportsDB v1 documented free API plus optional sourced UFC fight cards and sport publishers",
   "provider_note": "Scores and fixtures may be delayed or incomplete. TheSportsDB free tier offers limited event coverage. All kickoff times are source-provided start times.",
-  "sources_ok": 10,
+  "sources_ok": 11,
   "sources_attempted": 38,
   "leagues": [
     {
@@ -63,7 +63,7 @@
     {
       "id": "ligue1",
       "name": "French Ligue 1",
-      "events": 0
+      "events": 1
     },
     {
       "id": "ucl",
@@ -1022,19 +1022,19 @@
       "url": ""
     },
     {
-      "id": "sportsdb-2602143",
+      "id": "sportsdb-2602146",
       "league": "nba",
-      "name": "Milwaukee Bucks vs Philadelphia 76ers",
-      "date": "2027-01-02T01:00:00Z",
+      "name": "Charlotte Hornets vs Cleveland Cavaliers",
+      "date": "2027-01-02T18:00:00Z",
       "state": "upcoming",
       "status": "NS",
       "participants": [
         {
-          "name": "Milwaukee Bucks",
+          "name": "Charlotte Hornets",
           "score": ""
         },
         {
-          "name": "Philadelphia 76ers",
+          "name": "Cleveland Cavaliers",
           "score": ""
         }
       ],
@@ -1153,11 +1153,65 @@
         }
       ],
       "url": ""
+    },
+    {
+      "id": "sportsdb-2489592",
+      "league": "ligue1",
+      "name": "Brest vs Marseille",
+      "date": "2027-01-02T16:00:00Z",
+      "state": "upcoming",
+      "status": "NS",
+      "participants": [
+        {
+          "name": "Brest",
+          "score": ""
+        },
+        {
+          "name": "Marseille",
+          "score": ""
+        }
+      ],
+      "url": ""
     }
   ],
   "stories": [
     {
-      "title": "Littler to face Humphries in huge semi-final clash",
+      "title": "The sidearm men - meet England's secret weapons",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T06:41:20Z",
+      "league": "all"
+    },
+    {
+      "title": "Who am I? Plus today's other quizzes",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T06:37:08Z",
+      "league": "all"
+    },
+    {
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T06:33:31Z",
+      "league": "all"
+    },
+    {
+      "title": "Travis Head makes Australia captaincy call, Starc remains on track for Sydney Test",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/02/travis-head-makes-australia-test-captaincy-call",
+      "date": "2027-01-02T04:21:53Z",
+      "league": "all"
+    },
+    {
+      "title": "Emma Raducanu passes fitness test on return from injury in United Cup victory",
+      "source": "The Guardian Sport",
+      "url": "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury",
+      "date": "2027-01-02T03:59:28Z",
+      "league": "all"
+    },
+    {
+      "title": "Littler to face Humphries in titanic semi-final tie",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
       "date": "2027-01-02T00:03:42Z",
@@ -1199,7 +1253,7 @@
       "league": "all"
     },
     {
-      "title": "My family received death threats - Calvert-Lewin",
+      "title": "My family received death threats after I left Everton - Calvert-Lewin",
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
       "date": "2027-01-01T23:00:55Z",
@@ -1367,13 +1421,6 @@
       "league": "ufc"
     },
     {
-      "title": "England face Ireland, France and Italy in World Cup warm-ups",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T10:00:07Z",
-      "league": "all"
-    },
-    {
       "title": "Cheltenham left to count cost after sell-out New Year’s Day meeting abandoned",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2027/jan/01/cheltenham-horse-racing-abandonment",
@@ -1385,13 +1432,6 @@
       "source": "BBC Sport",
       "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
       "date": "2027-01-01T09:50:10Z",
-      "league": "all"
-    },
-    {
-      "title": "Is this really a 'weak ATP era'?",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6rmym3djmvpo?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T09:41:17Z",
       "league": "all"
     },
     {
@@ -1423,13 +1463,6 @@
       "league": "all"
     },
     {
-      "title": "The rising cost of running a marathon",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss",
-      "date": "2027-01-01T08:45:41Z",
-      "league": "all"
-    },
-    {
       "title": "World Blitz chess organisers admit mistake in 11-year-old Sivanandan’s groundbreaking final",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2027/jan/01/womens-world-blitz-chess-organisers-admit-mistake-11-year-old-bodhana-sivanandan-groundbreaking-final",
@@ -1451,24 +1484,10 @@
       "league": "all"
     },
     {
-      "title": "From under 11s to the big time: Emma Raducanu and Arthur Fery’s reunion for Team GB at United Cup",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2027/jan/01/from-under-11s-to-the-big-time-emma-raducanu-and-arthur-ferys-reunion-for-team-gb-at-united-cup",
-      "date": "2027-01-01T07:00:15Z",
-      "league": "all"
-    },
-    {
       "title": "Joe Burrow’s Bengals clinch AFC North as Ravens suffer another late collapse",
       "source": "The Guardian Sport",
       "url": "https://www.theguardian.com/sport/2026/dec/31/bengals-ravens-thursday-night-football-joe-burrow-fumble",
       "date": "2027-01-01T04:57:47Z",
-      "league": "all"
-    },
-    {
-      "title": "Jarman Impey’s speedboat death to be examined by Victoria police’s marine investigation unit",
-      "source": "The Guardian Sport",
-      "url": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
-      "date": "2027-01-01T02:26:31Z",
       "league": "all"
     }
   ]
